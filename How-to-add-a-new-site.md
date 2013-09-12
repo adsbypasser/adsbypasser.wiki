@@ -47,7 +47,7 @@ If you want to use wildcard match, you should use `@match`.
 
 ### include
 
-Though `@include`'s wildcard matching is more lenient than `@match`, but `@include` has a more powerful feature -- it supports **regular expression**:
+Though `@include`'s wildcard matching is more lenient than `@match`, it has a more powerful feature -- **regular expression** supports:
 
 ```javascript
 // @include /https?://.+\.example\.com/.+/
