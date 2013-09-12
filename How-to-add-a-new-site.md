@@ -120,25 +120,25 @@ To build (combine) these script files, you will need [Node.js] and [npm]. There 
 
 Once you are ready, please install `grunt-cli` by `npm`:
 
-```
+```plain
 # npm install -g grunt-cli
 ```
 
 Then use `npm` to install NoPicAds dependency by project:
 
-```
+```plain
 $ npm install
 ```
 
 Now you can use `grunt` command to build NoPicAds:
 
-```
+```plain
 $ grunt
 ```
 
 You will see some message like this:
 
-```
+```plain
 Running "clean:0" (clean) task
 Cleaning dest...OK
 
