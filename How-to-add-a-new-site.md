@@ -75,7 +75,7 @@ $.register({
 
 You need to register a new handler for this site. NoPicAds provides two convenient modules: `_` and `$`, to support you to write less, do more.
 
-You should register handler by `$.register`. `$.register` accepts an object, which has to properties: `rule` and `run`.
+You should register handler by `$.register`. `$.register` accepts an object, which has two properties: `rule` and `run`.
 
 `rule` is an object, which at least have one of these six properties: `scheme`, `host`, `port`, `path`, `query` and `hash`. Each property is a `Regexp`, which is used to match each component in `window.location`.
 
