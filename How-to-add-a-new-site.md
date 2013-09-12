@@ -50,7 +50,7 @@ If you want to use wildcard match, you should use `@match`.
 Though `@include`'s wildcard matching is more lenient than `@match`, but `@include` has a more powerful feature -- it supports **regular expression**:
 
 ```javascript
-// @include /https?://.+\.example.com/.+/
+// @include /https?://.+\.example\.com/.+/
 ```
 
 Note `/` don't need to be escaped.
