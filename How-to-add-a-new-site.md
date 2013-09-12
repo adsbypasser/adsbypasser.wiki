@@ -1,4 +1,8 @@
-Scripts of each site are placed in `src/sites`. You could add a new script, say `example.js`, into this directory (i.e.: your file should place in `src/sites/example.js`). For example:
+Scripts of each site are placed in `src/sites`.
+
+You could add a new script, say `example.js`, into this directory (i.e.: your file should place in `src/sites/example.js`).
+
+For example:
 
 ```javascript
 // ==UserScript==
@@ -21,6 +25,8 @@ $.register({
 // sublime: tab_size 2; translate_tabs_to_spaces true; detect_indentation false; use_tab_stops true;
 // kate: space-indent on; indent-width 2;
 ```
+
+I'll explain each part in following sections.
 
 ## Metadata block
 
