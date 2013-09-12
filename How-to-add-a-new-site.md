@@ -40,12 +40,12 @@ This block is necessary, and just same as a normal userscript. But you should on
 
 `@include` and `@match` are similar, both supports wildcard character `*`. But they still have special features so they can not replace each other.
 
-### `@match`
+### match
 
 The wildcard matching rule is more strict than `@include` (see [Match Patterns - Google Chrome]).
 If you want to use wildcard match, you should use `@match`.
 
-### `@include`
+### include
 
 Though `@include`'s wildcard matching is more lenient than `@match`, but `@include` has a more powerful feature -- it supports **regular expression**:
 
