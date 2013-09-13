@@ -163,3 +163,15 @@ var sum1 = _.P(sum3, 1, 2);
 sum1(3);
 // same as sum3(1, 2, 3)
 ```
+
+### `_.nop([...])` {void}
+
+A function accepts any argument and does nothing.
+
+### `_.info([...])` {void}
+
+A wrapper of `console.info`, but add `'NoPicAds: '` in front of the message.
+
+### `_.warn([...])` {void}
+
+A wrapper of `console.warn`, but add `'NoPicAds: '` in front of the message.
