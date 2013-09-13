@@ -148,3 +148,18 @@ t = _.T('{name} is {gender}');
 t({name: 'Bob', gender: 'male'});
 // 'Bob is male'
 ```
+
+### `_.P(callback, [...])` {Function}
+
+Partially apply arguments on `callback`.
+
+Example:
+
+```javascript
+function sum3 (a, b, c) {
+  return a + b + c;
+}
+var sum1 = _.P(sum3, 1, 2);
+sum1(3);
+// same as sum3(1, 2, 3)
+```
