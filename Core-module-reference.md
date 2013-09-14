@@ -8,12 +8,12 @@ This is the core module, provides some useful basic feature.
     - [`_.NoPicAdsError`](Core-module-reference#_nopicadserror)
     - [`CollectionProxy`](Core-module-reference#collectionproxy)
 * Functions
-    - [`_.C`](Core-module-reference#_c)
-    - [`_.T`](Core-module-reference#_t)
-    - [`_.P`](Core-module-reference#_p)
-    - [`_.nop`](Core-module-reference#_nop)
-    - [`_.info`](Core-module-reference#_info)
-    - [`_.warn`](Core-module-reference#_warn)
+    - [`_.C()`](Core-module-reference#_ccollection-collectionproxy)
+    - [`_.T()`](Core-module-reference#_ttemplate-function)
+    - [`_.P()`](Core-module-reference#_pcallback--function)
+    - [`_.nop()`](Core-module-reference#_nop-void)
+    - [`_.info()`](Core-module-reference#_info-void)
+    - [`_.warn()`](Core-module-reference#_warn-void)
 
 ## Classes
 
