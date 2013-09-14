@@ -2,6 +2,22 @@
 
 This module provides DOM related feature, almost all NoPicAds needs is in this module.
 
+## Table Of Contents
+
+* Functions
+    - [`$.register()`](DOM-module-reference#registerhandler-void)
+    - [`$()`](DOM-module-reference#selector-contextdocument-element)
+    - [`$.$()`](DOM-module-reference#selector-contextdocument-element-1)
+    - [`$.$$()`](DOM-module-reference#selector-contextdocument-collectionproxy)
+    - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
+    - [`$.redirect()`](DOM-module-reference#redirecturl-void)
+    - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
+    - [`$.postAndGo()`](DOM-module-reference#postandgourl-void)
+    - [`$.post()`](DOM-module-reference#posturl-data-callback-object)
+    - [`$.resetCookies()`](DOM-module-reference#resetcookies-void)
+    - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
+    - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
+
 ## Functions
 
 ### `$.register(handler)` {void}
