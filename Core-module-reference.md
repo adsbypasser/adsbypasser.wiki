@@ -5,11 +5,11 @@ This is the core module, provides some useful basic feature.
 ## Table Of Contents
 
 * Classes
-    - [`_.NoPicAdsError`](#_nopicadserror)
-    - [`CollectionProxy`](#collectionproxy)
+    - [`_.NoPicAdsError`](.#_nopicadserror)
+    - [`CollectionProxy`](./#collectionproxy)
 * Functions
-    - [`_.C`](#_c)
-    - [`_.T`](#_t)
+    - [`_.C`](./Core module reference#_c)
+    - [`_.T`](./core-module-reference#_t)
     - [`_.P`](#_p)
     - [`_.nop`](#_nop)
     - [`_.info`](#_info)
