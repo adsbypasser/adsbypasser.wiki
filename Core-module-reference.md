@@ -2,6 +2,19 @@
 
 This is the core module, provides some useful basic feature.
 
+## Table Of Contents
+
+* Classes
+    - [`_.NoPicAdsError`](#_nopicadserror)
+    - [`CollectionProxy`](#collectionproxy)
+* Functions
+    - [`_.C`](#_c)
+    - [`_.T`](#_t)
+    - [`_.P`](#_p)
+    - [`_.nop`](#_nop)
+    - [`_.info`](#_info)
+    - [`_.warn`](#_warn)
+
 ## Classes
 
 ### `_.NoPicAdsError`
