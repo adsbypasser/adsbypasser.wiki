@@ -4,10 +4,23 @@ This is the core module, provides some useful basic feature.
 
 ## Table Of Contents
 
-* Classes
+* [Classes](Core-module-reference#classes)
     - [`_.NoPicAdsError`](Core-module-reference#_nopicadserror)
+        + [Constructors](Core-module-reference#constructors)
+            * [`_.NoPicAdsError()`](Core-module-reference#_nopicadserrormessage)
+        + [Properties](Core-module-reference#properties)
+            * [`super`](Core-module-reference#super-function-static)
+            * [`name`](Core-module-reference#name-string)
+            * [`message`](Core-module-reference#message-string)
+        + [Methods](Core-module-reference#methods)
+            * [`extend()`](Core-module-reference#extendprotoprops-staticprops-function-static)
     - [`CollectionProxy`](Core-module-reference#collectionproxy)
-* Functions
+        + [Methods](Core-module-reference#methods-1)
+            * [`each()`](Core-module-reference#eachcallback-collectionproxy)
+            * [`find()`](Core-module-reference#findcallback-any)
+            * [`all()`](Core-module-reference#allcallback-boolean)
+            * [`map()`](Core-module-reference#mapcallback-array)
+* [Functions](Core-module-reference#functions)
     - [`_.C()`](Core-module-reference#_ccollection-collectionproxy)
     - [`_.T()`](Core-module-reference#_ttemplate-function)
     - [`_.P()`](Core-module-reference#_pcallback--function)
