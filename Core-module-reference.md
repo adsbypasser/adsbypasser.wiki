@@ -46,9 +46,9 @@ The error message.
 
 Use this method to create a subclass.
 
-`protoProps` is a object, describes the prototype of new class. Must have `name` and `constructor` property.
+`protoProps` is an object, describes the prototype of new class. Must have `name` and `constructor` property.
 
-`staticProps` is a object, describes static properties of new class.
+`staticProps` is an object, describes static properties of new class.
 
 Example:
 
