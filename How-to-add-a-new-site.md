@@ -11,7 +11,7 @@ For example:
 
 $.register({
   rule: {
-    host: /example.com$/,
+    host: /example\.com$/,
   },
   run: function () {
     'use strict';
