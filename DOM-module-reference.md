@@ -4,7 +4,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
 
 ## Table Of Contents
 
-* Functions
+* [Functions](DOM-module-reference#functions)
     - [`$.register()`](DOM-module-reference#registerhandler-void)
     - [`$()`](DOM-module-reference#selector-contextdocument-element)
     - [`$.$()`](DOM-module-reference#selector-contextdocument-element-1)
