@@ -5,3 +5,4 @@
 ### API reference
 
 * [[Core module reference]]
+* [[DOM module reference]]
