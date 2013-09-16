@@ -34,7 +34,7 @@ I'll explain each part in following sections.
 
 This block is necessary, and just same as a normal userscript. But you should only use `@include`, `@exclude` and `@match` here.
 
-`@include` and `@match` are similar, both supports wildcard character `*`. But they still have special features so they can not replace each other.
+`@include` and `@match` are similar, both supporting wildcard character `*`. But they still have special features so they can not replace each other.
 
 ### match
 
