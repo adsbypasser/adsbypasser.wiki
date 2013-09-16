@@ -20,10 +20,6 @@ $.register({
     $.redirect(i.src);
   },
 });
-
-// ex: ts=2 sts=2 sw=2 et
-// sublime: tab_size 2; translate_tabs_to_spaces true; detect_indentation false; use_tab_stops true;
-// kate: space-indent on; indent-width 2;
 ```
 
 I'll explain each part in following sections.
@@ -109,16 +105,6 @@ But if you need to define new variable outside the handlers, please wrap them in
   });
 })();
 ```
-
-## Modeline (optional)
-
-```javascript
-// ex: ts=2 sts=2 sw=2 et
-// sublime: tab_size 2; translate_tabs_to_spaces true; detect_indentation false; use_tab_stops true;
-// kate: space-indent on; indent-width 2;
-```
-
-This part is optional. Just some editor directives to keep indention settings.
 
 ## Build and test
 
