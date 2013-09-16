@@ -58,7 +58,7 @@ If you have many `@match` and `@exclude` in conjunction, you should use `@includ
 ```javascript
 $.register({
   rule: {
-    host: /example.com$/,
+    host: /example\.com$/,
   },
   run: function () {
     'use strict';
