@@ -1,85 +1,32 @@
 Scripts of each site are placed in `src/sites`.
 
-You could add a new script, say `example.js`, into this directory (i.e.: your file should place in `src/sites/example.js`).
+You should add a new script, say `example.js`, into this directory (i.e.: your file should place in `src/sites/example.js`).
 
 For example:
 
 ```javascript
-// ==UserScript==
-// @match          http://*.example.com/*
-// ==/UserScript==
-
 $.register({
   rule: {
     host: /example\.com$/,
   },
-  run: function () {
+  ready: function () {
     'use strict';
 
-    var i = $('#image');
-    $.redirect(i.src);
-  },
-});
-```
-
-I'll explain each part in following sections.
-
-## Metadata block
-
-```javascript
-// ==UserScript==
-// @match          http://*.example.com/*
-// ==/UserScript==
-```
-
-This block is necessary, and just same as a normal userscript. But you should only use `@include`, `@exclude` and `@match` here.
-
-`@include` and `@match` are similar, both supporting wildcard character `*`. But they still have special features so they can not replace each other.
-
-### match
-
-The wildcard matching rule is more strict than `@include` (see [Match Patterns - Google Chrome]).
-If you want to use wildcard match, you should use `@match`.
-
-### include
-
-Though `@include`'s wildcard matching is more lenient than `@match`, it has a more powerful feature -- **regular expression** supports:
-
-```javascript
-// @include /https?://.+\.example\.com/.+/
-```
-
-Note `/` don't need to be escaped.
-
-If you have many `@match` and `@exclude` in conjunction, you should use `@include` instead.
-
-## Script
-
-```javascript
-$.register({
-  rule: {
-    host: /example\.com$/,
-  },
-  run: function () {
-    'use strict';
-
-    var i = $('#image');
-    $.redirect(i.src);
+    var a = $('#skip');
+    $.openLink(a.href);
   },
 });
 ```
 
 You need to register a new handler for this site. NoPicAds provides two convenient modules: `_` and `$`, to support you to write less, do more.
 
-You should register handler by `$.register`. `$.register` accepts an object, which has two properties: `rule` and `run`.
+You should register handler by `$.register`, which takes an object as argument. In this example, we give it two properties: `rule` and `ready`.
 
-`rule` is an object, which at least have one of these six properties: `scheme`, `host`, `port`, `path`, `query` and `hash`. Each property is a `Regexp`, which is used to match each component in `window.location`.
+`rule` describes how to match this site. In this example it is an object with `host` property, which means `location.hostname` must match the given regular expression.
 
-In this example we only provide `host` property, and this is almost all you need for most sites.
+`ready` describes what actions should be done when the matched page has been parsed. You could use `$` to grab HTML element on the page. `$` supports CSS3 selector.
 
-`run` is a function, which describes what actions should be done in this page. You could use `$` to grab HTML element on the page. `$` supports CSS3 selector.
-
-Once you find out the URL you want, you could use `$.redirect` to redirect to the URL.
+Once you find out the URL you want, you could use `$.openLink` to redirect to the URL.
 
 ### Avoid name conflict
 
@@ -96,19 +43,19 @@ But if you need to define new variable outside the handlers, please wrap them in
 
   $.register({
     rule: /first pattern/,
-    run: commonRunner,
+    ready: commonRunner,
   });
 
   $.register({
     rule: /second pattern/,
-    run: commonRunner,
+    ready: commonRunner,
   });
 })();
 ```
 
 ## Build and test
 
-To build (combine) these script files, you will need [Node.js] and [npm]. There are tons of tutorials teach you how to install them, so I will not explain here.
+To build (combine) these script files, you will need [Node.js] and [npm]. There are tons of tutorials teaching you how to install them, so I will not explain here.
 
 Once you are ready, please install `grunt-cli` by `npm`:
 
@@ -153,6 +100,5 @@ Done, without errors.
 The file `dest/nopicads.user.js` is what you need, you can now install this script into your browser and make some test.
 
 
-[Match Patterns - Google Chrome]: http://developer.chrome.com/extensions/match_patterns.html
 [Node.js]: http://nodejs.org/
 [npm]: https://npmjs.org/
