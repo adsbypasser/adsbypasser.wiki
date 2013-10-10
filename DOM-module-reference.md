@@ -22,24 +22,66 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
 
 ### `$.register(handler)` {void}
 
-Register a URL handler. `handler` should has two properties:
+Register an URL handler. `handler` should has these properties:
 
-* `rule` {Object}
+* `rule` {Array|Function|Object|RegExp|String}
 
-    This object describes matching rules, must contains at least one of the following properties, each is a `RegExp`:
+    This property describes URL matching rule. The matching method is depends on types.
 
-    | property | `window.location` |
-    | --------:| ----------------- |
-    | `scheme` | `protocol`        |
-    |   `host` | `hostname`        |
-    |   `port` | `port`            |
-    |   `path` | `pathname`        |
-    |  `query` | `search`          |
-    |   `hash` | `hash`            |
+    - Array
 
-* `run(parts)` {void}
+        Could contains serial of rules, and will stop at the first matched rule.
+        Rules could be `Function`, `Object`, `RegExp`, `String`, or `Array`.
 
-    This function will run on matched page. `parts` object contains `window.location` matched result.
+    - Function
+
+        This function will be called like this: `predict(url_1, url_3, url_6)`.
+        `url_1` is `window.location.toString()`.
+        `url_3` is an object with three properties: `scheme` (e.g.: `https`), `host` (e.g.: `example.com:8080`) and `path` (e.g.: `/dir/path.html`).
+        `url_6` is an object with six properties, please see following section for detailed information.
+
+        If the url should be accepted, please return `null`, otherwise return any true value.
+
+        The return value will pass to handlers.
+
+    - Object
+
+        Must contains at least one of the following properties, each is a `RegExp`:
+
+        | property | `window.location` |
+        | --------:| ----------------- |
+        | `scheme` | `protocol`        |
+        |   `host` | `hostname`        |
+        |   `port` | `port`            |
+        |   `path` | `pathname`        |
+        |  `query` | `search`          |
+        |   `hash` | `hash`            |
+
+        The matched result will pass to handlers.
+
+    - RegExp
+
+        A regular expression to match whole URL.
+
+        The matched result will pass to handlers.
+
+    - String
+
+        A match string described in [Match Patterns - Google Chrome][1].
+
+        The URL will pass to handlers.
+
+* `start(match_result)` {void}
+
+    This function will call immediately, before DOM parsing and any external resource loading.
+
+    The content of `match_result` is depends on `rule`.
+
+* `ready(match_result)` {void}
+
+    This function will call after DOM parsed.
+
+    The content of `match_result` is depends on `rule`.
 
 Example:
 
@@ -187,3 +229,5 @@ Removes all timer registered by `window.setInterval`.
 ### `$.enableScrolling()` {void}
 
 Removes page's scroll lock.
+
+[1]: http://developer.chrome.com/extensions/match_patterns.html
