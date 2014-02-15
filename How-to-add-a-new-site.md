@@ -2,7 +2,7 @@ Scripts of each site are placed in `src/sites`.
 
 To add a new script, place `example.js` into this directory (note: your file should be placed in `src/sites/example.js`).
 
-For example:
+Example:
 
 ```javascript
 $.register({
