@@ -34,7 +34,7 @@ This is the core module, provides some useful basic feature.
 
 This is the basic exception class.
 
-It keeps call stack information, and provides convenient class inheritance method to create new exception class.
+It keeps call stack information and provides convenient class inheritance method to create new exception class.
 
 Example:
 
@@ -50,13 +50,16 @@ function Method () {
 
 ##### `_.NoPicAdsError(message)`
 
-Creates a exception class, `message` is the error message. Subclasses should chain this constructor.
+Creates an exception class.
+`message` is the error message.
+Subclasses should chain this constructor.
 
 #### Properties
 
 ##### `super` {Function} *static*
 
-This property keeps super class. If `super` is `null`, means this class is not a subclass.
+This property keeps super class.
+If `super` is `null`, means this class is not a subclass.
 
 ##### `name` {String}
 
