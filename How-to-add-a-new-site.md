@@ -1,6 +1,6 @@
 Scripts of each site are placed in `src/sites`.
 
-You should add a new script, say `example.js`, into this directory (i.e.: your file should place in `src/sites/example.js`).
+To add a new script, place `example.js` into this directory (note: your file should be placed in `src/sites/example.js`).
 
 For example:
 
@@ -18,11 +18,11 @@ $.register({
 });
 ```
 
-You need to register a new handler for this site. NoPicAds provides two convenient modules: `_` and `$`, to support you to write less, do more.
+When you register a new handler for this site, **NoPicAds** provides two convenient modules, `_` and `$`, for writing less code.
 
-You should register handler by `$.register`, which takes an object as argument. In this example, we give it two properties: `rule` and `ready`.
+You should register handler by `$.register`, which takes an object as an argument. In this example, we give it two properties: `rule` and `ready`.
 
-`rule` describes how to match this site. In this example it is an object with `host` property, which means `location.hostname` must match the given regular expression.
+`rule` describes how to match this site. In this example, it is an object with `host` property, which means that `location.hostname` must match the given regular expression.
 
 `ready` describes what actions should be done when the matched page has been parsed. You could use `$` to grab HTML element on the page. `$` supports CSS3 selector.
 
@@ -30,8 +30,10 @@ Once you find out the URL you want, you could use `$.openLink` to redirect to th
 
 ### Avoid name conflict
 
-Of course you can register two or more handlers in a file.
-But if you need to define new variable outside the handlers, please wrap them into a function scope.
+You can register two or more handlers in one file.
+But if you need to define new variable outside the handlers, wrap them into a function scope.
+
+For example:
 
 ```javascript
 (function () {
@@ -55,21 +57,21 @@ But if you need to define new variable outside the handlers, please wrap them in
 
 ## Build and test
 
-To build (combine) these script files, you will need [Node.js] and [npm]. There are tons of tutorials teaching you how to install them, so I will not explain here.
+To build (combine) these script files, you will need [Node.js] and [npm].
 
-Once you are ready, please install `grunt-cli` by `npm`:
+Once you are ready, install `grunt-cli` by `npm`:
 
 ```plain
 # npm install -g grunt-cli
 ```
 
-Then use `npm` to install NoPicAds dependency by project:
+Then use `npm` to install **NoPicAds**'s dependency:
 
 ```plain
 $ npm install
 ```
 
-Now you can use `grunt` command to build NoPicAds:
+Now you can use `grunt` command to build **NoPicAds**:
 
 ```plain
 $ grunt
