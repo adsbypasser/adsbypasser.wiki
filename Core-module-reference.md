@@ -32,7 +32,7 @@ This is the core module, provides some useful basic feature.
 
 This is the basic exception class.
 
-It keeps call stack information and provides convenient class inheritance method to create new exception class.
+It keeps call stack information and provides convenient class inheritance method to create new exception classes.
 
 Example:
 
@@ -57,7 +57,7 @@ Subclasses should chain this constructor.
 #### `super` {Function} *static*
 
 This property keeps super class.
-If `super` is `null`, means this class is not a subclass.
+If `super` is `null`, this means the class is not a subclass.
 
 #### `name` {String}
 
@@ -73,9 +73,9 @@ The error message.
 
 Use this method to create a subclass.
 
-`protoProps` is an object, describes the prototype of new class. Must have `name` and `constructor` property.
+`protoProps` is an object, which describes the prototype of the new class. It must have `name` and `constructor` property.
 
-`staticProps` is an object, describes static properties of new class.
+`staticProps` is an object, which describes static properties of the new class.
 
 Example:
 
@@ -103,7 +103,7 @@ This class abstracts collection algorithm for `Object` and `Array`. The construc
 
 #### `each(callback)` {CollectionProxy}
 
-Iterate each item in the collection. `callback` accepts three arguments: `value`, `key` and `self`. This method will return CollectionProxy itself, so you can chain methods.
+Iterate each item in the collection. `callback` accepts three arguments: `value`, `key` and `self`. This method will return CollectionProxy itself, so that you can chain methods.
 
 Example:
 
@@ -118,7 +118,7 @@ _.C({a: 1, b: 2, c: 3}).each(function (v, k) {
 
 #### `find(callback)` {any}
 
-Finds first element in the array pass the test implemented by the provided function. `callback` accepts three arguments: `value`, `key` and `self`. `find()` will return matched element.
+`find()` finds the first element in the array which passes the test implemented by the provided function. `callback` accepts three arguments: `value`, `key` and `self`. `find()` will return a matched element.
 
 Example:
 
@@ -131,7 +131,7 @@ var r = _.C([1, 2, 3]).find(function (v) {
 
 #### `all(callback)` {Boolean}
 
-Tests whether all elements in the array pass the test implemented by `callback`. `callback` accepts three arguments: `value`, `key` and `self`.
+`all()` tests whether all elements in the array which pass the test implemented by `callback`. `callback` accepts three arguments: `value`, `key` and `self`.
 
 Example:
 
@@ -144,7 +144,7 @@ var r = _.C([2, 4, 6]).all(function (v) {
 
 #### `map(callback)` {Array}
 
-Creates a new array with the results of calling `callback` on every element in this array. `callback` accepts three arguments: `value`, `key` and `self`.
+`map()` creates a new array with the result of calling `callback` on every element in this array. `callback` accepts three arguments: `value`, `key` and `self`.
 
 Example:
 
@@ -159,7 +159,7 @@ var a = _.C({a: 1, b: 2}).map(function (v, k) {
 
 ## `_.C(collection)` {CollectionProxy}
 
-`collection` can be an object or an array-like object (e.g.: `NodeList`). Will return a `CollectionProxy` object, which provides collection utilities.
+`collection` can be an object or an array-like object (e.g.: `NodeList`). This function will return `CollectionProxy`, which provides collection utilities.
 
 ## `_.T(template)` {Function}
 
@@ -178,7 +178,7 @@ t({name: 'Bob', gender: 'male'});
 
 ## `_.P(callback, [...])` {Function}
 
-Partially apply arguments on `callback`.
+`_.P` returns a new function that partially applies arguments on `callback`.
 
 Example:
 
@@ -193,12 +193,12 @@ sum1(3);
 
 ## `_.nop([...])` {void}
 
-A function accepts any argument and does nothing.
+`_.nop` is a function accepts any argument and does nothing.
 
 ## `_.info([...])` {void}
 
-A wrapper of `console.info`, but add `'NoPicAds: '` in front of the message.
+`_.info` is a wrapper of `console.info` and adds `'NoPicAds: '` in front of the message.
 
 ## `_.warn([...])` {void}
 
-A wrapper of `console.warn`, but add `'NoPicAds: '` in front of the message.
+`_.warn` is a wrapper of `console.warn` and adds `'NoPicAds: '` in front of the message.
