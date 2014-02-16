@@ -1,8 +1,6 @@
-# `$` Module
-
 This module provides DOM related feature, almost all NoPicAds needs is in this module.
 
-## Table Of Contents
+# Table Of Contents
 
 * [Functions](DOM-module-reference#functions)
     - [`$.register()`](DOM-module-reference#registerhandler-void)
@@ -18,9 +16,9 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
     - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
 
-## Functions
+# Functions
 
-### `$.register(handler)` {void}
+## `$.register(handler)` {void}
 
 Register an URL handler. `handler` should has these properties:
 
@@ -97,7 +95,7 @@ $.register({
 });
 ```
 
-### `$(selector, context=document)` {Element}
+## `$(selector, context=document)` {Element}
 
 Although I call `$` is a module, in fact it is a function.
 
@@ -120,7 +118,7 @@ var i = $('#dom-id');
 // i is the div element
 ```
 
-### `$.$(selector, context=document)` {Element}
+## `$.$(selector, context=document)` {Element}
 
 Same as `$()`, but returns `null` instead of throw exception if not found.
 
@@ -133,7 +131,7 @@ if (!i) {
 }
 ```
 
-### `$.$$(selector, context=document)` {CollectionProxy}
+## `$.$$(selector, context=document)` {CollectionProxy}
 
 Same as `$()`, but returns all matched elements. If no element matches `selector`, an empty `CollectionProxy` returned.
 
@@ -146,7 +144,7 @@ var s = $.$$('script').find(function (script) {
 // s is the first matched script tag
 ```
 
-### `$.removeNodes(selector, context=document)` {void}
+## `$.removeNodes(selector, context=document)` {void}
 
 Removes all nodes within the `context` that matches the specified group of `selector`.
 
@@ -157,7 +155,7 @@ $.removeNodes('iframe');
 // removes all iframe
 ```
 
-### `$.redirect(url)` {void}
+## `$.redirect(url)` {void}
 
 Redirect to `url`.
 
@@ -169,7 +167,7 @@ $.redirect(a.href);
 // will redirect to the link
 ```
 
-### `$.replace(imageUrl)` {void}
+## `$.replace(imageUrl)` {void}
 
 Stays on current page, and replace page content with a image which `imageUrl` points to.
 
@@ -183,7 +181,7 @@ $.replace(i.src);
 // will remove all existing elements and insert an img element
 ```
 
-### `$.postAndGo(url)` {void}
+## `$.postAndGo(url)` {void}
 
 Visit `url` by `POST` method. Some special sites can not use `GET` method to get the correct content.
 
@@ -195,7 +193,7 @@ $.postAndGo(f.action);
 // POST to form target
 ```
 
-### `$.post(url, data, callback)` {Object}
+## `$.post(url, data, callback)` {Object}
 
 Make an AJAX request to `url` by `POST` method. `data` can be a query string or an object. `callback` will be called when the request succeed.
 
@@ -218,15 +216,15 @@ $.post('/ajax', {
 // POST /ajax?args%5Blid%5D=123&args%5Boid%5D=456&opt=make_log
 ```
 
-### `$.resetCookies()` {void}
+## `$.resetCookies()` {void}
 
 Removes (expires) all cookies.
 
-### `$.removeAllTimer()` {void}
+## `$.removeAllTimer()` {void}
 
 Removes all timer registered by `window.setInterval`.
 
-### `$.enableScrolling()` {void}
+## `$.enableScrolling()` {void}
 
 Removes page's scroll lock.
 
