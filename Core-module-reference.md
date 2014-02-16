@@ -1,8 +1,6 @@
-# `_` Module
-
 This is the core module, provides some useful basic feature.
 
-## Table Of Contents
+# Table Of Contents
 
 * [Classes](Core-module-reference#classes)
     - [`_.NoPicAdsError`](Core-module-reference#_nopicadserror)
@@ -28,9 +26,9 @@ This is the core module, provides some useful basic feature.
     - [`_.info()`](Core-module-reference#_info-void)
     - [`_.warn()`](Core-module-reference#_warn-void)
 
-## Classes
+# Classes
 
-### `_.NoPicAdsError`
+## `_.NoPicAdsError`
 
 This is the basic exception class.
 
@@ -46,32 +44,32 @@ function Method () {
 }
 ```
 
-#### Constructors
+### Constructors
 
-##### `_.NoPicAdsError(message)`
+#### `_.NoPicAdsError(message)`
 
 Creates an exception class.
 `message` is the error message.
 Subclasses should chain this constructor.
 
-#### Properties
+### Properties
 
-##### `super` {Function} *static*
+#### `super` {Function} *static*
 
 This property keeps super class.
 If `super` is `null`, means this class is not a subclass.
 
-##### `name` {String}
+#### `name` {String}
 
 The name of this exception.
 
-##### `message` {String}
+#### `message` {String}
 
 The error message.
 
-#### Methods
+### Methods
 
-##### `extend(protoProps, [staticProps])` {Function} *static*
+#### `extend(protoProps, [staticProps])` {Function} *static*
 
 Use this method to create a subclass.
 
@@ -97,13 +95,13 @@ function Method () {
 }
 ```
 
-### `CollectionProxy`
+## `CollectionProxy`
 
 This class abstracts collection algorithm for `Object` and `Array`. The constructor is private, you should use `_.C()` to create one.
 
-#### Methods
+### Methods
 
-##### `each(callback)` {CollectionProxy}
+#### `each(callback)` {CollectionProxy}
 
 Iterate each item in the collection. `callback` accepts three arguments: `value`, `key` and `self`. This method will return CollectionProxy itself, so you can chain methods.
 
@@ -118,7 +116,7 @@ _.C({a: 1, b: 2, c: 3}).each(function (v, k) {
 // c 3
 ```
 
-##### `find(callback)` {any}
+#### `find(callback)` {any}
 
 Finds first element in the array pass the test implemented by the provided function. `callback` accepts three arguments: `value`, `key` and `self`. `find()` will return matched element.
 
@@ -131,7 +129,7 @@ var r = _.C([1, 2, 3]).find(function (v) {
 // r === 2
 ```
 
-##### `all(callback)` {Boolean}
+#### `all(callback)` {Boolean}
 
 Tests whether all elements in the array pass the test implemented by `callback`. `callback` accepts three arguments: `value`, `key` and `self`.
 
@@ -144,7 +142,7 @@ var r = _.C([2, 4, 6]).all(function (v) {
 // r is true
 ```
 
-##### `map(callback)` {Array}
+#### `map(callback)` {Array}
 
 Creates a new array with the results of calling `callback` on every element in this array. `callback` accepts three arguments: `value`, `key` and `self`.
 
@@ -157,13 +155,13 @@ var a = _.C({a: 1, b: 2}).map(function (v, k) {
 // ['a=1', 'b=2']
 ```
 
-## Functions
+# Functions
 
-### `_.C(collection)` {CollectionProxy}
+## `_.C(collection)` {CollectionProxy}
 
 `collection` can be an object or an array-like object (e.g.: `NodeList`). Will return a `CollectionProxy` object, which provides collection utilities.
 
-### `_.T(template)` {Function}
+## `_.T(template)` {Function}
 
 Compile `template` to a template function. You can use `'{index}'` or `'{key}'` as placeholder.
 
@@ -178,7 +176,7 @@ t({name: 'Bob', gender: 'male'});
 // 'Bob is male'
 ```
 
-### `_.P(callback, [...])` {Function}
+## `_.P(callback, [...])` {Function}
 
 Partially apply arguments on `callback`.
 
@@ -193,14 +191,14 @@ sum1(3);
 // same as sum3(1, 2, 3)
 ```
 
-### `_.nop([...])` {void}
+## `_.nop([...])` {void}
 
 A function accepts any argument and does nothing.
 
-### `_.info([...])` {void}
+## `_.info([...])` {void}
 
 A wrapper of `console.info`, but add `'NoPicAds: '` in front of the message.
 
-### `_.warn([...])` {void}
+## `_.warn([...])` {void}
 
 A wrapper of `console.warn`, but add `'NoPicAds: '` in front of the message.
