@@ -8,7 +8,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.$()`](DOM-module-reference#selector-contextdocument-element-1)
     - [`$.$$()`](DOM-module-reference#selector-contextdocument-collectionproxy)
     - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
-    - [`$.redirect()`](DOM-module-reference#redirecturl-void)
+    - [`$.openLink()`](DOM-module-reference#redirecturl-void)
     - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
     - [`$.postAndGo()`](DOM-module-reference#postandgourl-void)
     - [`$.post()`](DOM-module-reference#posturl-data-callback-object)
@@ -125,7 +125,7 @@ Same as `$()`, but returns `null` instead of throw exception if not found.
 Example:
 
 ```javascript
-var i = $('img');
+var i = $.$('img');
 if (!i) {
   /* other action */;
 }
@@ -155,7 +155,7 @@ $.removeNodes('iframe');
 // removes all iframe
 ```
 
-## `$.redirect(url)` {void}
+## `$.openLink(url)` {void}
 
 Redirect to `url`.
 
@@ -163,7 +163,7 @@ Example:
 
 ```javascript
 var a = $('a');
-$.redirect(a.href);
+$.openLink(a.href);
 // will redirect to the link
 ```
 
