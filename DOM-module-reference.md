@@ -139,7 +139,7 @@ if (!i) {
 
 ## `$.$$(selector, context=document)` {[CollectionProxy](Core-module-reference#collectionproxy)}
 
-Same as `$()`, but returns all matched elements. If no element matches `selector`, an empty `CollectionProxy` returned.
+Same as `$()`, but returns all matched elements. If no element matches `selector`, an empty [`CollectionProxy`](Core-module-reference#collectionproxy) returned.
 
 Example:
 
