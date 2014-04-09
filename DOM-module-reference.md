@@ -10,7 +10,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
     - [`$.openLink()`](DOM-module-reference#redirecturl-void)
     - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
-    - [`$.postAndGo()`](DOM-module-reference#postandgourl-void)
+    - [`$.postAndGo()`](DOM-module-reference#postandgourl-data-void)
     - [`$.post()`](DOM-module-reference#posturl-data-callback-headers-object)
     - [`$.get()`](DOM-module-reference#geturl-data-callback-headers-object)
     - [`$.resetCookies()`](DOM-module-reference#resetcookies-void)
@@ -182,9 +182,9 @@ $.replace(i.src);
 // will remove all existing elements and insert an img element
 ```
 
-## `$.postAndGo(url)` {void}
+## `$.postAndGo(url[, data])` {void}
 
-Visit `url` by `POST` method. Some special sites can not use `GET` method to get the correct content.
+Visit `url` by `POST` method. `data` can be a query string or an object. Some special sites can not use `GET` method to get the correct content.
 
 Example:
 
