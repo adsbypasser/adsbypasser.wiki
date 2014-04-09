@@ -11,7 +11,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.openLink()`](DOM-module-reference#redirecturl-void)
     - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
     - [`$.postAndGo()`](DOM-module-reference#postandgourl-void)
-    - [`$.post()`](DOM-module-reference#posturl-data-callback-object)
+    - [`$.post()`](DOM-module-reference#posturl-data-callback-headers-object)
     - [`$.get()`](DOM-module-reference#geturl-data-callback-headers-object)
     - [`$.resetCookies()`](DOM-module-reference#resetcookies-void)
     - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
@@ -194,9 +194,9 @@ $.postAndGo(f.action);
 // POST to form target
 ```
 
-## `$.post(url, data, callback)` {Object}
+## `$.post(url, data, callback, headers)` {Object}
 
-Make an AJAX request to `url` by `POST` method. `data` can be a query string or an object. `callback` will be called when the request succeed.
+Make an AJAX request to `url` by `POST` method. `data` can be a query string or an object. `headers` is an object or an array-like object that will add and overwrite default headers. `callback` will be called when the request succeed.
 
 If `data` is an object, it will be recursively serialize to a query string.
 
