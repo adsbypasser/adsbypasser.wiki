@@ -14,6 +14,8 @@ This is the core module, provides some useful basic feature.
             * [`extend()`](Core-module-reference#extendprotoprops-staticprops-function-static)
     - [`CollectionProxy`](Core-module-reference#collectionproxy)
         + [Methods](Core-module-reference#methods-1)
+            * [`size()`](Core-module-reference#sizecallback-Number)
+            * [`at()`](Core-module-reference#atcallback-any)
             * [`each()`](Core-module-reference#eachcallback-collectionproxy)
             * [`find()`](Core-module-reference#findcallback-any)
             * [`all()`](Core-module-reference#allcallback-boolean)
@@ -100,6 +102,18 @@ function Method () {
 This class abstracts collection algorithm for `Object` and `Array`. The constructor is private, you should use `_.C()` to create one.
 
 ### Methods
+
+#### `size()` {Number}
+
+Returns the number of elements in the CollectionProxy.
+
+Example:
+
+```javascript
+var size = _.C({a: 1, b: 2, c: 3}).size();
+_.info('Size of CollectionProxy: ' + size);
+// Size of CollectionProxy: 3
+```
 
 #### `each(callback)` {CollectionProxy}
 
