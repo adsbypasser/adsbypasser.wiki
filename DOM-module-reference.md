@@ -18,7 +18,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.getCookie()`](DOM-module-reference#getcookiekey-string)
     - [`$.setCookie()`](DOM-module-reference#setcookiekey-value-string)
     - [`$.resetCookies()`](DOM-module-reference#resetcookies-void)
-    - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-String)
+    - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-string)
     - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
     - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
 
