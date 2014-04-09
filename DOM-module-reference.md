@@ -15,6 +15,8 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.postAndGo()`](DOM-module-reference#postandgourl-data-void)
     - [`$.post()`](DOM-module-reference#posturl-data-callback-headers-object)
     - [`$.get()`](DOM-module-reference#geturl-data-callback-headers-object)
+    - [`$.getCookie`](DOM-module-reference#getcookiekey-string)
+    - [`$.setCookie()`](DOM-module-reference#setcookiekey-value-void)
     - [`$.resetCookies()`](DOM-module-reference#resetcookies-void)
     - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
     - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
@@ -267,6 +269,25 @@ $.get('/frame', {
 });
 // GET /frame?frameinfo%5Bid%5D=123&frameinfo%5Bnumber%5D=456
 ```
+
+## `$.getCookie(key)` {String}
+
+Returns the content of the cookie of the current document with name `key`.
+
+## `$.setCookie(key, value)` {String}
+
+Sets or replace the content of the cookie of the current document with name `key` by the value `value`.
+
+Example:
+
+```javascript
+$.setCookie('user', 'true');
+// Set the current page cookie named 'user' to the value 'true'
+```
+
+## `$.resetCookies()` {void}
+
+Removes (expires) all cookies.
 
 ## `$.resetCookies()` {void}
 
