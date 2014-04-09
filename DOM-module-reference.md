@@ -12,6 +12,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
     - [`$.postAndGo()`](DOM-module-reference#postandgourl-void)
     - [`$.post()`](DOM-module-reference#posturl-data-callback-object)
+    - [`$.get()`](DOM-module-reference#geturl-data-callback-headers-object)
     - [`$.resetCookies()`](DOM-module-reference#resetcookies-void)
     - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
     - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
@@ -214,6 +215,28 @@ $.post('/ajax', {
   // parse this text
 });
 // POST /ajax?args%5Blid%5D=123&args%5Boid%5D=456&opt=make_log
+```
+
+## `$.get(url, data, callback, headers)` {Object}
+
+Make an AJAX request to `url` (relative or absolute url) by `GET` method. `data` can be a query string or an object. `callback` will be called when the request succeed.
+
+If `data` is an object, it will be recursively serialize to a query string.
+
+Returns an object which has one method: `abort()`, used for canceling the request.
+
+Example:
+
+```javascript
+$.get('/frame', {
+  frameinfo: {
+    id: 123,
+    number: 456,
+  },
+}, function (text) {
+  // parse this text
+});
+// GET /frame?frameinfo%5Bid%5D=123&frameinfo%5Bnumber%5D=456
 ```
 
 ## `$.resetCookies()` {void}
