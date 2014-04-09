@@ -14,8 +14,8 @@ This is the core module, provides some useful basic feature.
             * [`extend()`](Core-module-reference#extendprotoprops-staticprops-function-static)
     - [`CollectionProxy`](Core-module-reference#collectionproxy)
         + [Methods](Core-module-reference#methods-1)
-            * [`size()`](Core-module-reference#sizecallback-Number)
-            * [`at()`](Core-module-reference#atcallback-any)
+            * [`size()`](Core-module-reference#size-number)
+            * [`at()`](Core-module-reference#at-any)
             * [`each()`](Core-module-reference#eachcallback-collectionproxy)
             * [`find()`](Core-module-reference#findcallback-any)
             * [`all()`](Core-module-reference#allcallback-boolean)
@@ -113,6 +113,18 @@ Example:
 var size = _.C({a: 1, b: 2, c: 3}).size();
 _.info('Size of CollectionProxy: ' + size);
 // Size of CollectionProxy: 3
+```
+
+#### `at(k)` {any}
+
+Returns the element in the position `k` of the CollectionProxy.
+
+Example:
+
+```javascript
+var element = _.C({1, 2, 3}).at(0);
+_.info('Element of CollectionProxy at position 1: ' + element);
+// Element of CollectionProxy at position 0: 1
 ```
 
 #### `each(callback)` {CollectionProxy}
