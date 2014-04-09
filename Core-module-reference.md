@@ -15,7 +15,7 @@ This is the core module, provides some useful basic feature.
     - [`CollectionProxy`](Core-module-reference#collectionproxy)
         + [Methods](Core-module-reference#methods-1)
             * [`size()`](Core-module-reference#size-number)
-            * [`at()`](Core-module-reference#at-any)
+            * [`at()`](Core-module-reference#atk-any)
             * [`each()`](Core-module-reference#eachcallback-collectionproxy)
             * [`find()`](Core-module-reference#findcallback-any)
             * [`all()`](Core-module-reference#allcallback-boolean)
