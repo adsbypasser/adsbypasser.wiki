@@ -219,7 +219,7 @@ $.post('/ajax', {
 
 ## `$.get(url, data, callback, headers)` {Object}
 
-Make an AJAX request to `url` (relative or absolute url) by `GET` method. `data` can be a query string or an object. `callback` will be called when the request succeed.
+Make an AJAX request to `url` (relative or absolute url) by `GET` method. `data` can be a query string or an object. `headers` is an object or an array-like object that will add and overwrite default headers. `callback` will be called when the request succeed.
 
 If `data` is an object, it will be recursively serialize to a query string.
 
