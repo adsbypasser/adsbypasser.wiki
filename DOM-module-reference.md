@@ -8,6 +8,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.$()`](DOM-module-reference#selector-contextdocument-element-1)
     - [`$.$$()`](DOM-module-reference#selector-contextdocument-collectionproxy)
     - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
+    - [`$.toDOM()`](DOM-module-reference#toDomrawHTML-XMLDocument)
     - [`$.openLink()`](DOM-module-reference#redirecturl-void)
     - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
     - [`$.postAndGo()`](DOM-module-reference#postandgourl-data-void)
@@ -154,6 +155,21 @@ Example:
 ```javascript
 $.removeNodes('iframe');
 // removes all iframe
+```
+
+## `$.toDOM(rawHTML)` {XMLDocument}
+
+Converts the `rawHTML` text to an XMLDocument object that can be used with standards Javascript functions and NoPicAds DOM functions as a context.
+
+Example:
+
+```javascript
+var doc = '<html><body><a id="redirect" href="http://example.org">Redirect</a></body></html>';
+// Convert our raw HTML to an XMLDocument for easier parsing
+var XMLDoc = $.toDOM(doc);
+var redirectURL = $('#redirect', XMLDoc);
+
+$.openLink(redirectURL);
 ```
 
 ## `$.openLink(url)` {void}
