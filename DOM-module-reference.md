@@ -18,6 +18,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.getCookie()`](DOM-module-reference#getcookiekey-string)
     - [`$.setCookie()`](DOM-module-reference#setcookiekey-value-string)
     - [`$.resetCookies()`](DOM-module-reference#resetcookies-void)
+    - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-String)
     - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
     - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
 
@@ -288,6 +289,24 @@ $.setCookie('user', 'true');
 ## `$.resetCookies()` {void}
 
 Removes (expires) all cookies.
+
+
+## `$.captcha(imgSrc, cb)` {String}
+
+Perform an OCR on the image located at `imgSrc` and return the captcha string to the callback `cb`.
+
+Example:
+
+```javascript
+var captchaSrc = $('img').src;
+$.captcha(captchaSrc, 
+   function(captchaString) {
+      // Fill the field with the capcha string
+      $('form > input#captcha').value = captchaString;
+      $('form').submit();
+   }
+);
+```
 
 ## `$.removeAllTimer()` {void}
 
