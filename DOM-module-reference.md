@@ -10,6 +10,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
     - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
     - [`$.openLink()`](DOM-module-reference#openlinkurl-void)
+    - [`$.openImage()`](DOM-module-reference#openimageurl-void)
     - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
     - [`$.postAndGo()`](DOM-module-reference#postandgourl-data-void)
     - [`$.post()`](DOM-module-reference#posturl-data-callback-headers-object)
@@ -182,6 +183,18 @@ Example:
 var a = $('a');
 $.openLink(a.href);
 // will redirect to the link
+```
+
+## `$.openImage(imgSrc)` {void}
+
+Redirect to the image `imgSrc`.
+
+Example:
+
+```javascript
+var img = $('img');
+$.openImage(img.src);
+// will redirect to the image
 ```
 
 ## `$.replace(imageUrl)` {void}
