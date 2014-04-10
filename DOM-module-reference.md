@@ -10,7 +10,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
     - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
     - [`$.openLink()`](DOM-module-reference#openlinkurl-void)
-    - [`$.openImage()`](DOM-module-reference#openimageurl-void)
+    - [`$.openImage()`](DOM-module-reference#openimageimgsrc-void)
     - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
     - [`$.postAndGo()`](DOM-module-reference#postandgourl-data-void)
     - [`$.post()`](DOM-module-reference#posturl-data-callback-headers-object)
