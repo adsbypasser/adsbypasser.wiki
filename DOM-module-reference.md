@@ -244,7 +244,7 @@ $.postAndGo(f.action);
 // POST to form target
 ```
 
-## `$.post(url, data, callback, headers)` {Object}
+## `$.post(url, data, callback[, headers])` {Object}
 
 Make an AJAX request to `url` by `POST` method. `data` can be a query string or an object. `headers` is an object or an array-like object that will add and overwrite default headers. `callback` will be called when the request succeed.
 
@@ -267,7 +267,7 @@ $.post('/ajax', {
 // POST /ajax?args%5Blid%5D=123&args%5Boid%5D=456&opt=make_log
 ```
 
-## `$.get(url, data, callback, headers)` {Object}
+## `$.get(url, data, callback[, headers])` {Object}
 
 Make an AJAX request to `url` (relative or absolute url) by `GET` method. `data` can be a query string or an object. `headers` is an object or an array-like object that will add and overwrite default headers. `callback` will be called when the request succeed.
 
