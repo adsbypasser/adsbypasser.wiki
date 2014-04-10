@@ -90,13 +90,31 @@ Register an URL handler. `handler` should has these properties:
 Example:
 
 ```javascript
+// Object
 $.register({
   rule: {
     host: /(example)\.com$/,
   },
-  run: function (parts) {
+  ready: function (parts) {
     _.info(parts.host[1]);
     // 'example'
+  },
+});
+
+// String
+$.register({
+  rule: 'http://example.com/*',
+  ready: function () {
+  },
+});
+
+// Array
+$.register({
+  rule: [
+    'http://example.com/*',
+    'http://another.example.com/*',
+  ],
+  start: function () {
   },
 });
 ```
