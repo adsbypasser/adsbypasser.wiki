@@ -219,7 +219,7 @@ sum1(3);
 
 ## `_.nop([...])` {void}
 
-`_.nop` is a function accepts any argument and does nothing.
+`_.nop` is a function accepting any argument and doing nothing.
 
 ## `_.info([...])` {void}
 
