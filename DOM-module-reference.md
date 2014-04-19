@@ -12,7 +12,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.openLink()`](DOM-module-reference#openlinkurl-void)
     - [`$.openImage()`](DOM-module-reference#openimageimgsrc-void)
     - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
-    - [`$.postAndGo()`](DOM-module-reference#postandgourl-data-void)
+    - [`$.openLinkByPost()`](DOM-module-reference#openlinkbyposturl-data-void)
     - [`$.post()`](DOM-module-reference#posturl-data-callback-headers-object)
     - [`$.get()`](DOM-module-reference#geturl-data-callback-headers-object)
     - [`$.getCookie()`](DOM-module-reference#getcookiekey-string)
@@ -206,6 +206,18 @@ $.openLink(a.href);
 // will redirect to the link
 ```
 
+## `$.openLinkByPost(url[, data])` {void}
+
+Visit `url` by `POST` method. `data` can be a query string or an object. Some special sites can not use `GET` method to get the correct content.
+
+Example:
+
+```javascript
+var f = $('form');
+$.openLinkByPost(f.action);
+// POST to form target
+```
+
 ## `$.openImage(imgSrc)` {void}
 
 Redirect to the image `imgSrc`.
@@ -230,18 +242,6 @@ Example:
 var i = $('img');
 $.replace(i.src);
 // will remove all existing elements and insert an img element
-```
-
-## `$.postAndGo(url[, data])` {void}
-
-Visit `url` by `POST` method. `data` can be a query string or an object. Some special sites can not use `GET` method to get the correct content.
-
-Example:
-
-```javascript
-var f = $('form');
-$.postAndGo(f.action);
-// POST to form target
 ```
 
 ## `$.post(url, data, callback[, headers])` {Object}
