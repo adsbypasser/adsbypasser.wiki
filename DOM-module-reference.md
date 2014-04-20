@@ -9,6 +9,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.$$()`](DOM-module-reference#selector-contextdocument-collectionproxy)
     - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
     - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
+    - [`$.searchScripts()`](DOM-module-reference#searchscriptspattern-context-string)
     - [`$.openLink()`](DOM-module-reference#openlinkurl-void)
     - [`$.openLinkByPost()`](DOM-module-reference#openlinkbyposturl-data-void)
     - [`$.openImage()`](DOM-module-reference#openimageimgsrc-void)
@@ -190,6 +191,24 @@ var doc = '<html><body><a id="redirect" href="http://example.org">Redirect</a></
 // Convert our raw HTML to an XMLDocument for easier parsing
 var XMLDoc = $.toDOM(doc);
 var redirectURL = $('#redirect', XMLDoc);
+
+$.openLink(redirectURL);
+```
+
+## `$.searchScripts(pattern [,context])` {String}
+
+Finds the first script in the `context` (by default `document`) which is matched by `pattern` and return the matches.
+
+Example:
+
+```javascript
+var doc = '<html><head><script>document.location.href="http://example.org";</script></head></html>';
+// Create a fake page for the example
+var XMLDoc = $.toDOM(doc);
+
+// Match in the scripts of the page
+var matches = $.searchScripts(/document\.location\.href="([^"]+)";/,XMLDoc);
+var redirectURL = matches[1];
 
 $.openLink(redirectURL);
 ```
