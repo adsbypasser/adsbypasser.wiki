@@ -11,6 +11,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
     - [`$.searchScripts()`](DOM-module-reference#searchscriptspattern-context-string)
     - [`$.openLink()`](DOM-module-reference#openlinkurl-void)
+    - [`$.openLinkWithReferer()`](DOM-module-reference#openlinkwithrefererurl-void)
     - [`$.openLinkByPost()`](DOM-module-reference#openlinkbyposturl-data-void)
     - [`$.openImage()`](DOM-module-reference#openimageimgsrc-void)
     - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
@@ -215,7 +216,7 @@ $.openLink(redirectURL);
 
 ## `$.openLink(url)` {void}
 
-Redirect to `url`.
+Redirect to `url` (HTTP referer is **not set**).
 
 Example:
 
@@ -223,6 +224,19 @@ Example:
 var a = $('a');
 $.openLink(a.href);
 // will redirect to the link
+```
+
+## `$.openLinkWithReferer(url)` {void}
+
+Redirect to `url` as if it was clicked by the user (HTTP referer **is set**).
+Use [`$.openLink()`](DOM-module-reference#openlinkurl-void) instead unless necessary (some websites check if the referer is correctly set).
+
+Example:
+
+```javascript
+var redirecter = $('a');
+$.openLinkWithReferer(redirecter.href);
+// will open a link that will redirect to the website, it checks the referer so we need to use this function
 ```
 
 ## `$.openLinkByPost(url[, data])` {void}
