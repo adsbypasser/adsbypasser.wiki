@@ -52,7 +52,7 @@ Register an URL handler. `handler` should has these properties:
 
     - Object
 
-        Must contains at least one of the following properties, each is a `RegExp`:
+        Must contains at least one of the following properties, each is a `RegExp` or an `Array` of `RegExp`:
 
         | property | `window.location` |
         | --------:| ----------------- |
