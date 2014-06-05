@@ -211,7 +211,7 @@ var doc = [
   '<html>',
   '<head>',
   '<script>document.location.href="http://example.org";</script>',
-  '<script>var ads = '/* some complicated code */&url=example.org'</script>',
+  '<script>var ads = "/* some complicated code */&url=example.org"</script>',
   '</head>',
   '</html>',
 ];
