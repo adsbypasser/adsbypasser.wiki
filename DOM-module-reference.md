@@ -200,15 +200,30 @@ $.openLink(redirectURL);
 
 Finds the first script in the `context` (by default `document`) which is matched by `pattern` and return the matches.
 
+`pattern` can be a `RegExp` or a string. If `pattern` is a `RegExp`, it will return the matched groups. If `pattern` is a string, it will return whole script content.
+
+If `pattern` is not a `RegExp` nor a string, or given `pattern` not found, returns `null`.
+
 Example:
 
 ```javascript
-var doc = '<html><head><script>document.location.href="http://example.org";</script></head></html>';
+var doc = [
+  '<html>',
+  '<head>',
+  '<script>document.location.href="http://example.org";</script>',
+  '<script>var ads = '/* some complicated code */&url=example.org'</script>',
+  '</head>',
+  '</html>',
+];
 // Create a fake page for the example
 var XMLDoc = $.toDOM(doc);
 
 // Match in the scripts of the page
-var matches = $.searchScripts(/document\.location\.href="([^"]+)";/,XMLDoc);
+var matches = $.searchScripts('var ads', XMLDoc);
+if (!matches.match(/url=([^&]+)/)) {
+  return;
+}
+matches = $.searchScripts(/document\.location\.href="([^"]+)";/, XMLDoc);
 var redirectURL = matches[1];
 
 $.openLink(redirectURL);
