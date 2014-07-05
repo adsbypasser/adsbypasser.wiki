@@ -385,7 +385,7 @@ Removes page's scroll lock.
 
 ## `$.inject([unsafe])` {any}
 
-Starting from *Firefox* 30+, the unsafeWindow uses new policy, see [here](https://blog.mozilla.org/addons/2014/04/10/changes-to-unsafewindow-for-the-add-on-sdk/).
+Starting from *Firefox* 30+, the `unsafeWindow` uses new policy, see [here](https://blog.mozilla.org/addons/2014/04/10/changes-to-unsafewindow-for-the-add-on-sdk/).
 
 In short, page-script can not normally access `Object`, `Array`, `Function` from userscript anymore. (but primitive types are okay, e.g.: `undefined`, `null`, `String`, `Number` ... etc)
 Instead, you must use `$.inject` to wrap objects first.
