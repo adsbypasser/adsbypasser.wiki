@@ -23,6 +23,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-string)
     - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
     - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
+    - [`$.inject()`](DOM-module-reference#inject-any)
 
 # Functions
 
@@ -381,5 +382,32 @@ Removes all timer registered by `window.setInterval`.
 ## `$.enableScrolling()` {void}
 
 Removes page's scroll lock.
+
+## `$.inject([unsafe])` {any}
+
+Starting from *Firefox* 30+, the unsafeWindow uses new policy, see [here](https://blog.mozilla.org/addons/2014/04/10/changes-to-unsafewindow-for-the-add-on-sdk/).
+
+In short, page-script can not normally access `Object`, `Array`, `Function` from userscript anymore. (but primitive types are okay, e.g.: `undefined`, `null`, `String`, `Number` ... etc)
+Instead, you must use `$.inject` to wrap objects first.
+
+If `unsafe` is a `Function`, returns the wrapped function. Please note you can not return function in this function.
+
+If `unsafe` is an `Object`, returns the wrapped object. Please note the wrapped object is a **clone**, which means any changes to the wrapped object does not change the original one, and vise versa.
+
+If `unsafe` is omitted, returns a wrapped empty object. Any changes to this object will reflect to both page-script and userscript.
+
+Example:
+```javascript
+// page-script can not call wrongFunction
+unsafeWindow.wrongFunction = function () {/* ... */};
+// page-script can call rightFunction
+unsafeWindow.rightFunction = $.inject(function () {/* ... */});
+
+// page-script can not access property in Array or Object
+unsafeWindow.aFunction([1,2,3], {a: 'b'});
+// must use $.inject first
+unsafeWindow.aFunction($.inject([1,2,3]), $.inject({a: 'b'}));
+```
+
 
 [1]: http://developer.chrome.com/extensions/match_patterns.html
