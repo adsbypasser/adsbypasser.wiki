@@ -23,7 +23,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
     - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-string)
     - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
     - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
-    - [`$.inject()`](DOM-module-reference#inject-any)
+    - [`$.inject()`](DOM-module-reference#injectunsafe-any)
 
 # Functions
 
