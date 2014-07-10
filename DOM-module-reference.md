@@ -3,27 +3,32 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
 # Table Of Contents
 
 * [Functions](DOM-module-reference#functions)
-    - [`$.register()`](DOM-module-reference#registerhandler-void)
-    - [`$()`](DOM-module-reference#selector-contextdocument-element)
-    - [`$.$()`](DOM-module-reference#selector-contextdocument-element-1)
-    - [`$.$$()`](DOM-module-reference#selector-contextdocument-collectionproxy)
-    - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
-    - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
-    - [`$.searchScripts()`](DOM-module-reference#searchscriptspattern-context-string)
-    - [`$.openLink()`](DOM-module-reference#openlinkurl-void)
-    - [`$.openLinkWithReferer()`](DOM-module-reference#openlinkwithrefererurl-void)
-    - [`$.openLinkByPost()`](DOM-module-reference#openlinkbyposturl-data-void)
-    - [`$.openImage()`](DOM-module-reference#openimageimgsrc-void)
-    - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
-    - [`$.post()`](DOM-module-reference#posturl-data-callback-headers-object)
-    - [`$.get()`](DOM-module-reference#geturl-data-callback-headers-object)
-    - [`$.getCookie()`](DOM-module-reference#getcookiekey-string)
-    - [`$.setCookie()`](DOM-module-reference#setcookiekey-value-string)
-    - [`$.resetCookies()`](DOM-module-reference#resetcookies-void)
-    - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-string)
-    - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
-    - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
-    - [`$.inject()`](DOM-module-reference#injectunsafe-any)
+    + DOM
+        - [`$()`](DOM-module-reference#selector-contextdocument-element)
+        - [`$.$()`](DOM-module-reference#selector-contextdocument-element-1)
+        - [`$.$$()`](DOM-module-reference#selector-contextdocument-collectionproxy)
+        - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
+        - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
+        - [`$.searchScripts()`](DOM-module-reference#searchscriptspattern-context-string)
+    + Redirecting
+        - [`$.openLink()`](DOM-module-reference#openlinkurl-void)
+        - [`$.openLinkWithReferer()`](DOM-module-reference#openlinkwithrefererurl-void)
+        - [`$.openLinkByPost()`](DOM-module-reference#openlinkbyposturl-data-void)
+        - [`$.openImage()`](DOM-module-reference#openimageimgsrc-void)
+        - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
+    + AJAX
+        - [`$.post()`](DOM-module-reference#posturl-data-callback-headers-object)
+        - [`$.get()`](DOM-module-reference#geturl-data-callback-headers-object)
+    + Cookie
+        - [`$.getCookie()`](DOM-module-reference#getcookiekey-string)
+        - [`$.setCookie()`](DOM-module-reference#setcookiekey-value-string)
+        - [`$.resetCookies()`](DOM-module-reference#resetcookies-void)
+    + Utility
+        - [`$.register()`](DOM-module-reference#registerhandler-void)
+        - [`$.inject()`](DOM-module-reference#injectunsafe-any)
+        - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
+        - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
+        - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-string)
 
 # Functions
 
