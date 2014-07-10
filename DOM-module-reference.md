@@ -10,6 +10,7 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
         - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
         - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
         - [`$.searchScripts()`](DOM-module-reference#searchscriptspattern-context-string)
+        - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
     + Redirecting
         - [`$.openLink()`](DOM-module-reference#openlinkurl-void)
         - [`$.openLinkWithReferer()`](DOM-module-reference#openlinkwithrefererurl-void)
@@ -27,7 +28,6 @@ This module provides DOM related feature, almost all NoPicAds needs is in this m
         - [`$.register()`](DOM-module-reference#registerhandler-void)
         - [`$.inject()`](DOM-module-reference#injectunsafe-any)
         - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
-        - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
         - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-string)
 
 # Functions
