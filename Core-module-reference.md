@@ -30,7 +30,7 @@ This is the core module, provides some useful basic feature.
 
 # Classes
 
-## `_.NoPicAdsError`
+## `_.AdsBypasserError`
 
 This is the basic exception class.
 
@@ -41,14 +41,14 @@ Example:
 ```javascript
 function Method () {
   // ...
-  throw new _.NoPicAdsError('catch me if you can');
+  throw new _.AdsBypasserError('catch me if you can');
   // ...
 }
 ```
 
 ### Constructors
 
-#### `_.NoPicAdsError(message)`
+#### `_.AdsBypasserError(message)`
 
 Creates an exception class.
 `message` is the error message.
