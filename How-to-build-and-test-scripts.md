@@ -6,13 +6,13 @@ Once you are ready, install `grunt-cli` by `npm`:
 # npm install -g grunt-cli
 ```
 
-Then use `npm` to install **NoPicAds**'s dependency:
+Then use `npm` to install **AdsBypasser**'s dependency:
 
 ```plain
 $ npm install
 ```
 
-Now you can use `grunt` command to build **NoPicAds**:
+Now you can use `grunt` command to build **AdsBypasser**:
 
 ```plain
 $ grunt
