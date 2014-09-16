@@ -3,9 +3,9 @@ This is the core module, provides some useful basic feature.
 # Table Of Contents
 
 * [Classes](Core-module-reference#classes)
-    - [`_.NoPicAdsError`](Core-module-reference#_nopicadserror)
+    - [`_.AdsBypasserError`](Core-module-reference#_adsbypassererror)
         + [Constructors](Core-module-reference#constructors)
-            * [`_.NoPicAdsError()`](Core-module-reference#_nopicadserrormessage)
+            * [`_.AdsBypasserError()`](Core-module-reference#_adsbypassererrormessage)
         + [Properties](Core-module-reference#properties)
             * [`super`](Core-module-reference#super-function-static)
             * [`name`](Core-module-reference#name-string)
