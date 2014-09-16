@@ -34,13 +34,13 @@ File "dest/metadata.js" created.
 Running "concat:script" (concat) task
 File "dest/script.js" created.
 
-Running "concat:nopicads" (concat) task
-File "dest/nopicads.user.js" created.
+Running "adsbypasser" (concat) task
+File "dest/adsbypasser.user.js" created.
 
 Done, without errors.
 ```
 
-The file `dest/nopicads.user.js` is what you need, you can now install this script into your browser and make some test.
+The file `dest/adsbypasser.user.js` is what you need, you can now install this script into your browser and make some test.
 
 
 [Node.js]: http://nodejs.org/
