@@ -20,7 +20,7 @@ $.register({
 });
 ```
 
-When you register a new handler for this site, **NoPicAds** provides two convenient modules, `_` and `$`, for writing less code.
+When you register a new handler for this site, **AdsBypasser** provides two convenient modules, `_` and `$`, for writing less code.
 
 You should register handler by `$.register`, which takes an object as an argument. In this example, we give it two properties: `rule` and `ready`.
 
