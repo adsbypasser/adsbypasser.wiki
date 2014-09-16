@@ -1,4 +1,4 @@
-This module provides DOM related feature, almost all NoPicAds needs is in this module.
+This module provides DOM related feature, almost all AdsBypasser needs is in this module.
 
 # Table Of Contents
 
@@ -189,7 +189,7 @@ $.removeNodes('iframe');
 
 ## `$.toDOM(rawHTML)` {XMLDocument}
 
-Converts the `rawHTML` text to an XMLDocument object that can be used with standards Javascript functions and NoPicAds DOM functions as a context.
+Converts the `rawHTML` text to an XMLDocument object that can be used with standards Javascript functions and AdsBypasser DOM functions as a context.
 
 Example:
 
