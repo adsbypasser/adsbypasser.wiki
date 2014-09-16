@@ -47,12 +47,16 @@ Register an URL handler. `handler` should has these properties:
 
     - Function
 
+        This variant is special.
+        It will call on `DOMContentLoaded` instead of document-start.
+        If you need to detect pattern by the HTML content instead of URL, please use this variant.
+
         This function will be called like this: `predict(url_1, url_3, url_6)`.
         `url_1` is `window.location.toString()`.
         `url_3` is an object with three properties: `scheme` (e.g.: `https`), `host` (e.g.: `example.com:8080`) and `path` (e.g.: `/dir/path.html`).
         `url_6` is an object with six properties, please see following section for detailed information.
 
-        If the url should be accepted, please return `null`, otherwise return any true value.
+        If the url should be accepted, please return any true value, otherwise return `null`.
 
         The return value will pass to handlers.
 
