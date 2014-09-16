@@ -1,6 +1,8 @@
 Scripts of each site are placed in `src/sites`.
+We have three categories of sites: `image`, `link`, `file`.
+Please place the script to the right categories.
 
-To add a new script, place `example.js` into this directory (note: your file should be placed in `src/sites/example.js`).
+If you want to add `example.com`, which is a short-link site, you should create a script in `src/sites/link/example.com.js`.
 
 Example:
 
