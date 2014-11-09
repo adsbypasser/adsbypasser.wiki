@@ -4,7 +4,12 @@ I will write some explanation here so anyone can discuss about this if he/she ne
 
 ## What kind of sites can be added
 
-So far we have four kind of sites: **image hosting sites**, **short-link sites**, **file hosting sites** and **paste bin sites**.
+So far we have four kind of sites:
+
+1. **image hosting sites**
+2. **short-link sites**
+3. **file hosting sites**
+4. **paste bin sites**
 
 And they should have ads on their pages that annoying enough. By annoying I mean, requiring you to wait or click continue, popping windows, overlaying some shit above the real content ... etc.
 
