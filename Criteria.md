@@ -11,7 +11,7 @@ So far we have four kind of sites:
 3. **file hosting sites**
 4. **paste bin sites**
 
-Ads on them should be annoying enough. By annoying I mean, requiring you to wait or click continue, popping windows, overlaying some shit above the real content ... etc.
+Ads on them should be annoying enough. By annoying I mean, requiring you to wait or click continue, popping windows, overlapping some shit above the real content ... etc.
 
 I'm not an anti-ad crusader, also I'm not a 24/7 programer. So if I think some sites is not that annoying to me, I might reject those requests. If you want that site badly, you could write the script and make a pull-request.
 
