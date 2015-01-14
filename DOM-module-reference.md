@@ -302,13 +302,13 @@ $.replace(i.src);
 // will remove all existing elements and insert an img element
 ```
 
-## `$.post(url, data, callback[, headers])` {Object}
+## `$.post(url[, data[, headers]])` {Promise}
 
-Make an AJAX request to `url` by `POST` method. `data` can be a query string or an object. `headers` is an object or an array-like object that will add and overwrite default headers. `callback` will be called when the request succeed.
+Make an AJAX request to `url` by `POST` method. `data` can be a query string or an object. `headers` is an object or an array-like object that will add and overwrite default headers.
 
 If `data` is an object, it will be recursively serialize to a query string.
 
-Returns an object which has one method: `abort()`, used for canceling the request.
+Returns a [Promise], which has an extra method: `abort()`, used for canceling the request.
 
 Example:
 
@@ -319,19 +319,19 @@ $.post('/ajax', {
     oid: 456,
   },
   opt: 'make_log',
-}, function (text) {
+}).then(function (text) {
   // parse this text
 });
 // POST /ajax?args%5Blid%5D=123&args%5Boid%5D=456&opt=make_log
 ```
 
-## `$.get(url, data, callback[, headers])` {Object}
+## `$.get(url[, data[, headers]])` {Promise}
 
-Make an AJAX request to `url` (relative or absolute url) by `GET` method. `data` can be a query string or an object. `headers` is an object or an array-like object that will add and overwrite default headers. `callback` will be called when the request succeed.
+Make an AJAX request to `url` (relative or absolute url) by `GET` method. `data` can be a query string or an object. `headers` is an object or an array-like object that will add and overwrite default headers.
 
 If `data` is an object, it will be recursively serialize to a query string.
 
-Returns an object which has one method: `abort()`, used for canceling the request.
+Returns a [Promise], which has an extra method: `abort()`, used for canceling the request.
 
 Example:
 
@@ -341,7 +341,7 @@ $.get('/frame', {
     id: 123,
     number: 456,
   },
-}, function (text) {
+}).then(function (text) {
   // parse this text
 });
 // GET /frame?frameinfo%5Bid%5D=123&frameinfo%5Bnumber%5D=456
@@ -420,3 +420,4 @@ unsafeWindow.aFunction($.inject([1,2,3]), $.inject({a: 'b'}));
 
 
 [1]: http://developer.chrome.com/extensions/match_patterns.html
+[Promise]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
