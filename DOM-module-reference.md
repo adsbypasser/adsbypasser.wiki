@@ -4,8 +4,8 @@ This module provides DOM related feature, almost all AdsBypasser needs is in thi
 
 * [Functions](DOM-module-reference#functions)
     + AJAX
-        - [`$.get()`](DOM-module-reference#geturl-data-callback-headers-object)
-        - [`$.post()`](DOM-module-reference#posturl-data-callback-headers-object)
+        - [`$.get()`](DOM-module-reference#geturl-data-headers-promise)
+        - [`$.post()`](DOM-module-reference#posturl-data-headers-promise)
     + Cookie
         - [`$.getCookie()`](DOM-module-reference#getcookiekey-string)
         - [`$.resetCookies()`](DOM-module-reference#resetcookies-void)
