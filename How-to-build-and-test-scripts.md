@@ -1,21 +1,15 @@
 To build (combine) these script files, you will need [Node.js] and [npm].
 
-Once you are ready, install `grunt-cli` by `npm`:
-
-```plain
-# npm install -g grunt-cli
-```
-
-Then use `npm` to install **AdsBypasser**'s dependency:
+Once you are ready, use `npm` to install **AdsBypasser**'s dependency:
 
 ```plain
 $ npm install
 ```
 
-Now you can use `grunt` command to build **AdsBypasser**:
+Now you can use `npm` command to build **AdsBypasser**:
 
 ```plain
-$ grunt
+$ npm run build
 ```
 
 You will see some message like this:
