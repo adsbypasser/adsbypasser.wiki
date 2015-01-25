@@ -14,7 +14,6 @@ This module provides DOM related feature, almost all AdsBypasser needs is in thi
         - [`$()`](DOM-module-reference#selector-contextdocument-element)
         - [`$.$()`](DOM-module-reference#selector-contextdocument-element-1)
         - [`$.$$()`](DOM-module-reference#selector-contextdocument-collectionproxy)
-        - [`$.enableScrolling()`](DOM-module-reference#enablescrolling-void)
         - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
         - [`$.searchScripts()`](DOM-module-reference#searchscriptspattern-context-string)
         - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
@@ -26,7 +25,7 @@ This module provides DOM related feature, almost all AdsBypasser needs is in thi
         - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
     + Utility
         - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-string)
-        - [`$.inject()`](DOM-module-reference#injectunsafe-any)
+        - [`$.window`](DOM-module-reference#window-unsafewindow)
         - [`$.register()`](DOM-module-reference#registerhandler-void)
         - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
 
@@ -387,10 +386,6 @@ $.captcha(captchaSrc,
 ## `$.removeAllTimer()` {void}
 
 Removes all timer registered by `window.setInterval`.
-
-## `$.enableScrolling()` {void}
-
-Removes page's scroll lock.
 
 ## `$.window` {unsafeWindow}
 
