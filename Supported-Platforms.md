@@ -4,16 +4,21 @@
 ***
 
 * Mozilla Firefox 30+
-    * GreaseMonkey 2.0+
+    * [GreaseMonkey 2.0+]
 * Google Chrome 32+
-    * TamperMonkey
+    * [TamperMonkey]
 * Safari 8+
-    * TamperMonkey
+    * [TamperMonkey]
 * Opera 28+
-    * ViolentMonkey
+    * [ViolentMonkey]
 * Mozilla Firefox 25~29
-    * GreaseMonkey 1.15
+    * [GreaseMonkey 1.15]
     * have to turn on `dom.promise.enabled` in `about:config`
 * Mozilla Firefox 24
-    * GreaseMonkey 1.15
+    * [GreaseMonkey 1.15]
     * have to turn on `dom.future.enabled` in `about:config`
+
+[TamperMonkey]: https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo
+[ViolentMonkey]: https://addons.opera.com/en/extensions/details/violent-monkey/
+[GreaseMonkey 1.15]: https://addons.mozilla.org/firefox/addon/greasemonkey/versions/1.15
+[GreaseMonkey 2.0+]: https://addons.mozilla.org/firefox/addon/greasemonkey/
