@@ -1,0 +1,19 @@
+1. Basically operating systems do not make differences.
+2. If you are using a derived browser that uses its own version number, please convert it back to the official one.
+
+***
+
+* Mozilla Firefox 30+
+    * GreaseMonkey 2.0+
+* Google Chrome 32+
+    * TamperMonkey
+* Safari 8+
+    * TamperMonkey
+* Opera 28+
+    * ViolentMonkey
+* Mozilla Firefox 25~29
+    * GreaseMonkey 1.15
+    * have to turn on `dom.promise.enabled` in `about:config`
+* Mozilla Firefox 24
+    * GreaseMonkey 1.15
+    * have to turn on `dom.future.enabled` in `about:config`
