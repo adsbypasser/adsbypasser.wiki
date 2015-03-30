@@ -1,3 +1,6 @@
+You will find on this page the list of the supported browsers.
+If you want us to support a new browser / userscript manager, please file an issue.
+
 1. Basically operating systems do not make differences.
 2. If you are using a derived browser that uses its own version number, please convert it back to the official one.
 
