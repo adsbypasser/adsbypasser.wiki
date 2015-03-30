@@ -8,7 +8,9 @@
 * Mozilla Firefox
     * 30+
         * [GreaseMonkey 2.0+]
-    * 25~29
+    * 29
+        * [GreaseMonkey 1.15]
+    * 25~28
         * [GreaseMonkey 1.15]
         * have to turn on `dom.promise.enabled` in `about:config`
     * 24
