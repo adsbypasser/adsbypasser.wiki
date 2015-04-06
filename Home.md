@@ -4,6 +4,7 @@
 * [[How to build and test scripts]]
 * [[Criteria]]
 * [[Supported Platforms]]
+* [[Runtime Configurations]]
 
 ### API reference
 
