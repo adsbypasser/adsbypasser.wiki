@@ -144,15 +144,29 @@ _.C({a: 1, b: 2, c: 3}).each(function (v, k) {
 
 #### `find(callback)` {any}
 
-`find()` finds the first element in the array which passes the test implemented by the provided function. `callback` accepts three arguments: `value`, `key` and `self`. `find()` will return a matched element.
+`find()` finds the first element in the array which passes the test implemented by the provided function.
+
+`callback` accepts three arguments: `value`, `key` and `self`.
+This callback should return `_.none` if not matched, otherwise it could return any object.
+
+`find()` will return an object which has three keys: `key` is the matched element's index/key, `value` is the matched element, and `payload` is the object returned from `callback`.
 
 Example:
 
 ```javascript
 var r = _.C([1, 2, 3]).find(function (v) {
-  return v === 2;
+  if (v === 2) {
+    return 'matched!';
+  } else {
+    return _.none;
+  }
 });
-// r === 2
+console.info(r);
+// {
+//   key: 1,
+//   value: 2,
+//   payload: 'matched!',
+// }
 ```
 
 #### `all(callback)` {Boolean}
@@ -220,6 +234,10 @@ sum1(3);
 ## `_.nop([...])` {void}
 
 `_.nop` is a function accepting any argument and doing nothing.
+
+## `_.none` {Object}
+
+`_.none` is a special object that indicates an invalid value.
 
 ## `_.info([...])` {void}
 
