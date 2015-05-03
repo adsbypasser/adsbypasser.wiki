@@ -25,6 +25,7 @@ This is the core module, provides some useful basic feature.
     - [`_.T()`](Core-module-reference#_ttemplate-function)
     - [`_.P()`](Core-module-reference#_pcallback--function)
     - [`_.nop()`](Core-module-reference#_nop-void)
+    - [`_.none`](Core-module-reference#_none-object)
     - [`_.info()`](Core-module-reference#_info-void)
     - [`_.warn()`](Core-module-reference#_warn-void)
 
