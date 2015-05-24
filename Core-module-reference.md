@@ -232,6 +232,10 @@ sum1(3);
 // same as sum3(1, 2, 3)
 ```
 
+## `_.parseJSON(json)` {Object}
+
+Just like `JSON.parse`, but instead of throwing an exception, it returns `_.none` when it failed to parse JSON.
+
 ## `_.nop([...])` {void}
 
 `_.nop` is a function accepting any argument and doing nothing.
