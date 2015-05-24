@@ -24,6 +24,7 @@ This is the core module, provides some useful basic feature.
     - [`_.C()`](Core-module-reference#_ccollection-collectionproxy)
     - [`_.T()`](Core-module-reference#_ttemplate-function)
     - [`_.P()`](Core-module-reference#_pcallback--function)
+    - [`_.parseJSON()`](Core-module-reference#_parsejsonjson-object)
     - [`_.nop()`](Core-module-reference#_nop-void)
     - [`_.none`](Core-module-reference#_none-object)
     - [`_.info()`](Core-module-reference#_info-void)
