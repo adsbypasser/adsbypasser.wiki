@@ -16,6 +16,7 @@ If you want us to support a new browser / userscript manager, please file an iss
     * 25~28
         * [GreaseMonkey 1.15]
         * have to turn on `dom.promise.enabled` in `about:config`
+        * `Promise` has a bug in Gecko 25~27 (Gecko 28 is fine), please consider to install [this script][FalsePromise] to fix the bug.
     * 24
         * [GreaseMonkey 1.15]
         * have to turn on `dom.future.enabled` in `about:config`
@@ -32,3 +33,4 @@ If you want us to support a new browser / userscript manager, please file an iss
 [ViolentMonkey]: https://addons.opera.com/en/extensions/details/violent-monkey/
 [GreaseMonkey 1.15]: https://addons.mozilla.org/firefox/addon/greasemonkey/versions/1.15
 [GreaseMonkey 2.0+]: https://addons.mozilla.org/firefox/addon/greasemonkey/
+[FalsePromise]: https://github.com/legnaleurc/falsepromise
