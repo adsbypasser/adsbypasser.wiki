@@ -19,9 +19,7 @@ This module provides DOM related feature, almost all AdsBypasser needs is in thi
         - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
     + Redirecting
         - [`$.openImage()`](DOM-module-reference#openimageimgsrc-void)
-        - [`$.openLink()`](DOM-module-reference#openlinkurl-void)
-        - [`$.openLinkByPost()`](DOM-module-reference#openlinkbyposturl-data-void)
-        - [`$.openLinkWithReferer()`](DOM-module-reference#openlinkwithrefererurl-void)
+        - [`$.openLink()`](DOM-module-reference#openlinkurl-options-void)
         - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
     + Utility
         - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-string)
