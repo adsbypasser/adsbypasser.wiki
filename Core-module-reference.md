@@ -237,6 +237,10 @@ sum1(3);
 
 Just like `JSON.parse`, but instead of throwing an exception, it returns `_.none` when it failed to parse JSON.
 
+## `_.isString(value)` {Boolean}
+
+Determines given value is a `String`.
+
 ## `_.nop([...])` {void}
 
 `_.nop` is a function accepting any argument and doing nothing.
