@@ -238,40 +238,43 @@ var redirectURL = matches[1];
 $.openLink(redirectURL);
 ```
 
-## `$.openLink(url)` {void}
+## `$.openLink(url, [options])` {void}
 
-Redirect to `url` (HTTP referer is **not set**).
+Redirect to `url`.
 
-Example:
+`options` have the following keys:
 
-```javascript
-var a = $('a');
-$.openLink(a.href);
-// will redirect to the link
-```
+**referer**
 
-## `$.openLinkWithReferer(url)` {void}
+If it is `true`, HTTP `Referer` header will be sent. **Defaults to true**.
 
-Redirect to `url` as if it was clicked by the user (HTTP referer **is set**).
-Use [`$.openLink()`](DOM-module-reference#openlinkurl-void) instead unless necessary (some websites check if the referer is correctly set).
+**post**
 
-Example:
+An object or a string that contains POST data.
+If this key is set, the request will use POST, otherwise use GET.
+**Defaults to undefined**.
+
+Examples:
 
 ```javascript
 var redirecter = $('a');
-$.openLinkWithReferer(redirecter.href);
+$.openLink(redirecter.href);
 // will open a link that will redirect to the website, it checks the referer so we need to use this function
 ```
 
-## `$.openLinkByPost(url[, data])` {void}
-
-Visit `url` by `POST` method. `data` can be a query string or an object. Some special sites can not use `GET` method to get the correct content.
-
-Example:
+```javascript
+var a = $('a');
+$.openLink(a.href, {
+  referer: false,
+});
+// will redirect to the link without Referer
+```
 
 ```javascript
 var f = $('form');
-$.openLinkByPost(f.action);
+$.openLink(f.action, {
+  post: {},
+});
 // POST to form target
 ```
 
