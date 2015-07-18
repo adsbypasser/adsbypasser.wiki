@@ -20,7 +20,6 @@ This module provides DOM related feature, almost all AdsBypasser needs is in thi
     + Redirecting
         - [`$.openImage()`](DOM-module-reference#openimageimgsrc-void)
         - [`$.openLink()`](DOM-module-reference#openlinkurl-options-void)
-        - [`$.replace()`](DOM-module-reference#replaceimageurl-void)
     + Utility
         - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-string)
         - [`$.window`](DOM-module-reference#window-unsafewindow)
@@ -276,9 +275,21 @@ $.openLink(f.action, {
 // POST to form target
 ```
 
-## `$.openImage(imgSrc)` {void}
+## `$.openImage(imageUrl, [options])` {void}
 
-Redirect to the image `imgSrc`.
+Redirect to the image `imageUrl`.
+
+`options` have the following keys:
+
+**replace**
+
+Stays on current page, and replace the whole page content with a image which `imageUrl` points to.
+This is useful when browsers can not show the image directly (e.g.: forcing download attachment, wrong mime type ... etc.).
+**Defaults to false**
+
+**referer**
+
+If it is `true`, HTTP `Referer` header will be sent. **Defaults to false**.
 
 Example:
 
@@ -286,20 +297,6 @@ Example:
 var img = $('img');
 $.openImage(img.src);
 // will redirect to the image
-```
-
-## `$.replace(imageUrl)` {void}
-
-Stays on current page, and replace page content with a image which `imageUrl` points to.
-
-This is useful when browser can not show image directly, cause by wrong response header (e.g.: file attachment, wrong mime type ... etc.).
-
-Example:
-
-```javascript
-var i = $('img');
-$.replace(i.src);
-// will remove all existing elements and insert an img element
 ```
 
 ## `$.post(url[, data[, headers]])` {Promise}
