@@ -31,6 +31,6 @@ If you want us to support a new browser / userscript manager, please file an iss
 [TamperMonkey]: https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo
 [TamperMonkey Safari]: https://safari.tampermonkey.net/tampermonkey.safariextz
 [ViolentMonkey]: https://addons.opera.com/en/extensions/details/violent-monkey/
-[GreaseMonkey 1.15]: https://addons.mozilla.org/firefox/addon/greasemonkey/versions/1.15
+[GreaseMonkey 1.15]: https://addons.mozilla.org/firefox/addon/greasemonkey/versions/1.15.1-signed
 [GreaseMonkey 2.0+]: https://addons.mozilla.org/firefox/addon/greasemonkey/
 [FalsePromise]: https://github.com/legnaleurc/falsepromise
