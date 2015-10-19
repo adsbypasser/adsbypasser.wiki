@@ -242,6 +242,10 @@ Just like `JSON.parse`, but instead of throwing an exception, it returns `_.none
 
 Determines given value is a `String`.
 
+## `_.wait(msDelay)` {Promise}
+
+Returns a promise that resolves after `msDelay` milliseconds.
+
 ## `_.nop([...])` {void}
 
 `_.nop` is a function accepting any argument and doing nothing.
