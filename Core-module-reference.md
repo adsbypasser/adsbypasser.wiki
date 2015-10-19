@@ -26,6 +26,7 @@ This is the core module, provides some useful basic feature.
     - [`_.P()`](Core-module-reference#_pcallback--function)
     - [`_.parseJSON()`](Core-module-reference#_parsejsonjson-object)
     - [`_.isString()`](Core-module-reference#_isstringvalue-boolean)
+    - [`_.wait()`](Core-module-reference#_waitmsdelay-promise)
     - [`_.nop()`](Core-module-reference#_nop-void)
     - [`_.none`](Core-module-reference#_none-object)
     - [`_.info()`](Core-module-reference#_info-void)
