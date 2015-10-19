@@ -126,7 +126,7 @@ Returns the element in the position `k` of the CollectionProxy.
 Example:
 
 ```javascript
-var element = _.C({1, 2, 3}).at(0);
+var element = _.C([1, 2, 3]).at(0);
 _.info('Element of CollectionProxy at position 0: ' + element);
 // Element of CollectionProxy at position 0: 1
 ```
