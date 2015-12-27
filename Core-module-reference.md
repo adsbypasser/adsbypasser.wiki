@@ -247,6 +247,36 @@ Determines given value is a `String`.
 
 Returns a promise that resolves after `msDelay` milliseconds.
 
+Example:
+
+```javascript
+_.wait(500).then(function () {
+    // do stage 1
+    return _.get('url');
+}).then(function (data) {
+    // do stage 2
+});
+```
+
+## `_.try(msDelay, fn)` {Promise}
+
+Calls `fn` every `msDelay` milliseconds, until the return value of `fn` is not `_.none`, resolves with the returned value.
+
+Example:
+
+```javascript
+_.try(500, function () {
+    var link = findLink();
+    if (link) {
+        return link;
+    } else {
+        return _.none;
+    }
+}).then(function (link) {
+    $.openLink(link);
+});
+```
+
 ## `_.nop([...])` {void}
 
 `_.nop` is a function accepting any argument and doing nothing.
