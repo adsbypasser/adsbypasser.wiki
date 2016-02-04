@@ -11,7 +11,11 @@ So far we have four kind of sites:
 3. **file hosting sites**
 4. **text paste sites**
 
-Ads on them should be annoying enough. By annoying I mean, requiring you to wait or click continue, popping windows, overlapping some shit above the real content, etc.
+Ads on them should be annoying enough. By annoying I mean:
+
+* requiring you to wait before it can continue
+* popping windows
+* overlapping some shit above the real content
 
 I'm not an anti-ad crusader, also I'm not a 24/7 programmer. So if I think some sites are not that annoying, I might reject those requests. If you want some site badly, you can write the rule yourself and make a pull-request.
 
