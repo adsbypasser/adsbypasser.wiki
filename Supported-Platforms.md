@@ -16,7 +16,7 @@ If you want us to support a new browser / userscript manager, please file an iss
     * 25~28
         * [GreaseMonkey 1.15]
         * have to turn on `dom.promise.enabled` in `about:config`
-        * `Promise` has a bug (i.e. `TypeError: Not enough arguments to Promise.resolve`) in Gecko 25~27, please consider to install [this script][FalsePromise] to fix the bug.
+        * `Promise` has a [bug](https://bugzil.la/939906) (i.e. `TypeError: Not enough arguments to Promise.resolve`) in Gecko 25~27, please consider to install [this script][FalsePromise] to fix the bug.
     * 24
         * [GreaseMonkey 1.15]
         * have to turn on `dom.future.enabled` in `about:config`
