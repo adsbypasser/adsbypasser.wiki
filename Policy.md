@@ -8,8 +8,8 @@ So far we have four kind of sites:
 
 1. **image hosting sites**
 2. **short-link sites**
-3. **file hosting sites**
-4. **text paste sites**
+3. **file hosting sites**<sup>1</sup>
+4. **text paste sites**<sup>1</sup>
 
 Ads on them should be annoying enough. By annoying I mean:
 
@@ -18,6 +18,8 @@ Ads on them should be annoying enough. By annoying I mean:
 * overlapping some shit above the real content
 
 I'm not an anti-ad crusader, also I'm not a 24/7 programmer. So if I think some sites are not that annoying, I will reject those requests.
+
+<sup>1</sup>As per [#878](https://github.com/adsbypasser/adsbypasser/issues/878), I'll not write code for these sites. Please send pull request.
 
 ## What should a handler script do
 
