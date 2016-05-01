@@ -17,7 +17,7 @@ Ads on them should be annoying enough. By annoying I mean:
 * popping windows
 * overlapping some shit above the real content
 
-I'm not an anti-ad crusader, also I'm not a 24/7 programmer. So if I think some sites are not that annoying, I might reject those requests. If you want some site badly, you can write the rule yourself and make a pull-request.
+I'm not an anti-ad crusader, also I'm not a 24/7 programmer. So if I think some sites are not that annoying, I might reject those requests.
 
 ## What should a handler script do
 
