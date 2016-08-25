@@ -13,4 +13,3 @@
 
 * [[Core module reference]]
 * [[DOM module reference]]
-*
