@@ -8,6 +8,7 @@ If you want us to support a new browser / userscript manager, please file an iss
 * Google Chrome
     * 32+
         * [TamperMonkey]
+        * [ViolentMonkey for Chromium]
 * Mozilla Firefox
     * 30+
         * [GreaseMonkey 2.0+]
@@ -22,7 +23,7 @@ If you want us to support a new browser / userscript manager, please file an iss
         * have to turn on `dom.future.enabled` in `about:config`
 * Opera
     * 28+
-        * [ViolentMonkey]
+        * [ViolentMonkey for Opera]
 * Safari
     * 8+
         * [TamperMonkey Safari]
@@ -32,7 +33,8 @@ If you want us to support a new browser / userscript manager, please file an iss
 
 [TamperMonkey]: https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo
 [TamperMonkey Safari]: https://safari.tampermonkey.net/tampermonkey.safariextz
-[ViolentMonkey]: https://addons.opera.com/en/extensions/details/violent-monkey/
+[ViolentMonkey for Opera]: https://addons.opera.com/en/extensions/details/violent-monkey/
+[ViolentMonkey for Chromium]: https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag
 [GreaseMonkey 1.15]: https://addons.mozilla.org/firefox/addon/greasemonkey/versions/1.15.1-signed
 [GreaseMonkey 2.0+]: https://addons.mozilla.org/firefox/addon/greasemonkey/
 [FalsePromise]: https://github.com/legnaleurc/falsepromise
