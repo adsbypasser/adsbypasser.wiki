@@ -19,6 +19,8 @@ Ads on them should be annoying enough. By annoying I mean:
 
 I'm not an anti-ad crusader, also I'm not a 24/7 programmer. So if I think some sites are not that annoying, I will reject those requests.
 
+Also the site should be a general purpose site, i.e. it is designed to proxy a link or host a image. So a random news site or forum are not covered in this case.
+
 <sup>1</sup>As per [#878](https://github.com/adsbypasser/adsbypasser/issues/878), I'll not write code for these sites. Please send pull request.
 
 ## What should a handler script do
