@@ -12,15 +12,8 @@ If you want us to support a new browser / userscript manager, please file an iss
 * Mozilla Firefox
     * 30+
         * [GreaseMonkey 2.0+]
-    * 29
+    * 24~29
         * [GreaseMonkey 1.15]
-    * 25~28
-        * [GreaseMonkey 1.15]
-        * have to turn on `dom.promise.enabled` in `about:config`
-        * `Promise` had a [bug](https://bugzil.la/939906) (e.g. `TypeError: Not enough arguments to Promise.resolve`) in Gecko 25~27, please consider to install [this script][FalsePromise] to fix the bug.
-    * 24
-        * [GreaseMonkey 1.15]
-        * have to turn on `dom.future.enabled` in `about:config`
 * Opera
     * 28+
         * [ViolentMonkey for Opera]
