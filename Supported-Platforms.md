@@ -10,6 +10,8 @@ If you want us to support a new browser / userscript manager, please file an iss
         * [TamperMonkey]
         * [ViolentMonkey for Chromium]
 * Mozilla Firefox
+    * 57+
+        * [GreaseMonkey 4.0+]
     * 30+
         * [GreaseMonkey 2.0+]
     * 24~29
