@@ -13,8 +13,8 @@ If you want us to support a new browser / userscript manager, please file an iss
     * 57+
         * [GreaseMonkey 4.0+]
     * 30+
-        * [GreaseMonkey 2.0+]
         * [GreaseMonkey 3.0+]
+        * [GreaseMonkey 2.0+]
     * 24~29
         * [GreaseMonkey 1.15]
 * Opera
@@ -35,5 +35,4 @@ If you want us to support a new browser / userscript manager, please file an iss
 [GreaseMonkey 2.0+]: https://addons.mozilla.org/firefox/addon/greasemonkey/versions/2.3.1-signed
 [GreaseMonkey 3.0+]: https://addons.mozilla.org/firefox/addon/greasemonkey/versions/3.17
 [GreaseMonkey 4.0+]: https://addons.mozilla.org/firefox/addon/greasemonkey/
-[FalsePromise]: https://github.com/legnaleurc/falsepromise
 [User scripts and styles]: http://midori-browser.org/faqs/#user_scripts_and_styles
