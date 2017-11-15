@@ -10,8 +10,7 @@ This is the core module, provides some useful basic feature.
             * [`name`](Core-module-reference#name-string)
             * [`message`](Core-module-reference#message-string)
 * [Functions](Core-module-reference#functions)
-    - [`_.P()`](Core-module-reference#_pcallback--function)
-    - [`_.parseJSON()`](Core-module-reference#_parsejsonjson-object)
+    - [`_.partial()`](Core-module-reference#_partialcallback--function)
     - [`_.isString()`](Core-module-reference#_isstringvalue-boolean)
     - [`_.wait()`](Core-module-reference#_waitmsdelay-promise)
     - [`_.try()`](Core-module-reference#_trymsdelay-fn-promise)
@@ -72,10 +71,6 @@ var sum1 = _.partial(sum3, 1, 2);
 sum1(3);
 // same as sum3(1, 2, 3)
 ```
-
-## `_.parseJSON(json)` {Object}
-
-Just like `JSON.parse`, but instead of throwing an exception, it returns `_.none` when it failed to parse JSON.
 
 ## `_.isString(value)` {Boolean}
 
