@@ -35,53 +35,6 @@ Register an URL handler. `handler` should has these properties:
 
     This property describes URL matching rule. The matching method is depends on types.
 
-    - Array
-
-        Could contains serial of rules, and will stop at the first matched rule.
-        Rules could be `Function`, `Object`, `RegExp`, `String`, or `Array`.
-
-    - Function
-
-        This variant is special.
-        It will call on `DOMContentLoaded` instead of document-start.
-        If you need to detect pattern by the HTML content instead of URL, please use this variant.
-
-        This function will be called like this: `predict(url_1, url_3, url_6)`.
-        `url_1` is `window.location.toString()`.
-        `url_3` is an object with three properties: `scheme` (e.g.: `https`), `host` (e.g.: `example.com:8080`) and `path` (e.g.: `/dir/path.html`).
-        `url_6` is an object with six properties, please see following section for detailed information.
-
-        If the url should be accepted, please return any true value, otherwise return `null`.
-
-        The return value will pass to handlers.
-
-    - Object
-
-        Must contains at least one of the following properties, each is a `RegExp` or an `Array` of `RegExp`:
-
-        | property | `window.location` |
-        | --------:| ----------------- |
-        | `scheme` | `protocol`        |
-        |   `host` | `hostname`        |
-        |   `port` | `port`            |
-        |   `path` | `pathname`        |
-        |  `query` | `search`          |
-        |   `hash` | `hash`            |
-
-        The matched result will pass to handlers.
-
-    - RegExp
-
-        A regular expression to match whole URL.
-
-        The matched result will pass to handlers.
-
-    - String
-
-        A match string described in [Match Patterns - Google Chrome][1].
-
-        The URL will pass to handlers.
-
 * `start(match_result)` {void}
 
     This function will call immediately, before DOM parsing and any external resource loading.
@@ -389,6 +342,59 @@ unsafeWindow.aFunction([1,2,3], {a: 'b'});
 // you should use $.window
 $.window.aFunction([1,2,3], {a: 'b'});
 ```
+
+# Concept
+
+## URL pattern
+
+The URL pattern used in `$.register` can be the following types.
+
+### Array
+
+Contains serial of rules, and will stop at the first matched rule.
+Rules can be `Function`, `Object`, `RegExp`, `String`, or `Array`.
+
+### Function
+
+This variant is special.
+It will call on `DOMContentLoaded` instead of document-start.
+If you need to detect pattern by the HTML content instead of URL, please use this variant.
+
+This function will be called like this: `predict(url_1, url_3, url_6)`.
+`url_1` is `window.location.toString()`.
+`url_3` is an object with three properties: `scheme` (e.g.: `https`), `host` (e.g.: `example.com:8080`) and `path` (e.g.: `/dir/path.html`).
+`url_6` is an object with six properties, please see following section for detailed information.
+
+If the url should be accepted, please return any value which can be evaluated as `true`, otherwise return `null`.
+
+The return value will pass to the URL handler.
+
+### Object
+
+Must contains at least one of the following properties, each is a `RegExp` or an `Array` of `RegExp`:
+
+| property | `window.location` |
+| --------:| ----------------- |
+| `scheme` | `protocol`        |
+|   `host` | `hostname`        |
+|   `port` | `port`            |
+|   `path` | `pathname`        |
+|  `query` | `search`          |
+|   `hash` | `hash`            |
+
+The matched result will pass to handlers.
+
+### RegExp
+
+A regular expression to match whole URL.
+
+The matched result will pass to handlers.
+
+### String
+
+A match string described in [Match Patterns - Google Chrome][1].
+
+The URL will pass to handlers.
 
 
 [1]: http://developer.chrome.com/extensions/match_patterns.html
