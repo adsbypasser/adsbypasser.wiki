@@ -13,7 +13,7 @@ This module provides DOM related feature, almost all AdsBypasser needs are in th
     + DOM
         - [`$()`](DOM-module-reference#selector-contextdocument-element)
         - [`$.$()`](DOM-module-reference#selector-contextdocument-element-1)
-        - [`$.$$()`](DOM-module-reference#selector-contextdocument-collectionproxy)
+        - [`$.$$()`](DOM-module-reference#selector-contextdocument-nodelist)
         - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
         - [`$.searchScripts()`](DOM-module-reference#searchscriptspattern-context-string)
         - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
