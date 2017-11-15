@@ -163,14 +163,15 @@ if (!i) {
 }
 ```
 
-## `$.$$(selector, context=document)` {[CollectionProxy](Core-module-reference#collectionproxy)}
+## `$.$$(selector, context=document)` {NodeList}
 
-Same as `$()`, but returns all matched elements. If no element matches `selector`, an empty [`CollectionProxy`](Core-module-reference#collectionproxy) returned.
+Same as `$()`, but returns all matched elements. If no element matches `selector`, an empty NodeList returned.
 
 Example:
 
 ```javascript
-var s = $.$$('script').find(function (script) {
+let s = $.$$('script');
+s = _.find(s, (script) => {
   return script.textContent.indexOf('redirect');
 });
 // s is the first matched script tag
