@@ -72,6 +72,33 @@ sum1(3);
 // same as sum3(1, 2, 3)
 ```
 
+## `_.find(collection, fn)` {Array}
+
+Finds the first matched result in the `collection` which passes the test implemented by the provided function `fn`.
+
+`fn` accepts three arguments: `value`, `key` and `self`.
+This function should return `_.none` if not matched, otherwise it could return any object.
+
+`_.find()` will return an array which has three items:
+
+    0. the matched element's index/key
+    1. the matched element itself
+    2. the object returned from `fn`
+
+Example:
+
+```javascript
+let [index, value, rv] = _.find([1, 2, 3], (v) => {
+  if (v === 2) {
+    return 'matched!';
+  } else {
+    return _.none;
+  }
+});
+console.info(index, value, rv);
+// 1, 2, matched!
+```
+
 ## `_.isString(value)` {Boolean}
 
 Determines given value is a `String`.
