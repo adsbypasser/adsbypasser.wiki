@@ -11,7 +11,6 @@ This is the core module, provides some useful basic feature.
             * [`name`](Core-module-reference#name-string)
             * [`message`](Core-module-reference#message-string)
 * [Functions](Core-module-reference#functions)
-    - [`_.C()`](Core-module-reference#_ccollection-collectionproxy)
     - [`_.T()`](Core-module-reference#_ttemplate-function)
     - [`_.P()`](Core-module-reference#_pcallback--function)
     - [`_.parseJSON()`](Core-module-reference#_parsejsonjson-object)
@@ -65,10 +64,6 @@ The name of this exception.
 The error message.
 
 # Functions
-
-## `_.C(collection)` {CollectionProxy}
-
-`collection` can be an object or an array-like object (e.g.: `NodeList`). This function will return `CollectionProxy`, which provides collection utilities.
 
 ## `_.T(template)` {Function}
 
