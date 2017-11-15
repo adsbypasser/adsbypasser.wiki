@@ -14,8 +14,8 @@ This module provides DOM related feature, almost all AdsBypasser needs are in th
         - [`$()`](DOM-module-reference#selector-contextdocument-element)
         - [`$.$()`](DOM-module-reference#selector-contextdocument-element-1)
         - [`$.$$()`](DOM-module-reference#selector-contextdocument-nodelist)
-        - [`$.removeNodes()`](DOM-module-reference#removenodesselector-contextdocument-void)
-        - [`$.searchScripts()`](DOM-module-reference#searchscriptspattern-context-string)
+        - [`$.remove()`](DOM-module-reference#removeselector-contextdocument-void)
+        - [`$.searchFromScripts()`](DOM-module-reference#searchfromscriptspattern-context-string)
         - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
     + Redirecting
         - [`$.openImage()`](DOM-module-reference#openimageimageurl-options-void)
