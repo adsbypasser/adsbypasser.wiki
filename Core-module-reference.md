@@ -10,8 +10,6 @@ This is the core module, provides some useful basic feature.
             * [`super`](Core-module-reference#super-function-static)
             * [`name`](Core-module-reference#name-string)
             * [`message`](Core-module-reference#message-string)
-        + [Methods](Core-module-reference#methods)
-            * [`extend()`](Core-module-reference#extendprotoprops-staticprops-function-static)
     - [`CollectionProxy`](Core-module-reference#collectionproxy)
         + [Methods](Core-module-reference#methods-1)
             * [`size()`](Core-module-reference#size-number)
@@ -73,34 +71,6 @@ The name of this exception.
 #### `message` {String}
 
 The error message.
-
-### Methods
-
-#### `extend(protoProps, [staticProps])` {Function} *static*
-
-Use this method to create a subclass.
-
-`protoProps` is an object, which describes the prototype of the new class. It must have `name` and `constructor` property.
-
-`staticProps` is an object, which describes static properties of the new class.
-
-Example:
-
-```javascript
-var NewError = _.NoPicAdsError.extend({
-  name: 'NewError',
-  constructor: function (msg) {
-    // must chain constructor
-    NewError.super.constructor.call(this, msg);
-  },
-});
-
-function Method () {
-  // ...
-  throw new NewError('some error message');
-  // ...
-}
-```
 
 ## `CollectionProxy`
 
