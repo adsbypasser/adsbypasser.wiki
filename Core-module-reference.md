@@ -10,14 +10,6 @@ This is the core module, provides some useful basic feature.
             * [`super`](Core-module-reference#super-function-static)
             * [`name`](Core-module-reference#name-string)
             * [`message`](Core-module-reference#message-string)
-    - [`CollectionProxy`](Core-module-reference#collectionproxy)
-        + [Methods](Core-module-reference#methods-1)
-            * [`size()`](Core-module-reference#size-number)
-            * [`at()`](Core-module-reference#atk-any)
-            * [`each()`](Core-module-reference#eachcallback-collectionproxy)
-            * [`find()`](Core-module-reference#findcallback-any)
-            * [`all()`](Core-module-reference#allcallback-boolean)
-            * [`map()`](Core-module-reference#mapcallback-array)
 * [Functions](Core-module-reference#functions)
     - [`_.C()`](Core-module-reference#_ccollection-collectionproxy)
     - [`_.T()`](Core-module-reference#_ttemplate-function)
@@ -71,104 +63,6 @@ The name of this exception.
 #### `message` {String}
 
 The error message.
-
-## `CollectionProxy`
-
-This class abstracts collection algorithm for `Object` and `Array`. The constructor is private, you should use `_.C()` to create one.
-
-### Methods
-
-#### `size()` {Number}
-
-Returns the number of elements in the CollectionProxy.
-
-Example:
-
-```javascript
-var size = _.C({a: 1, b: 2, c: 3}).size();
-_.info('Size of CollectionProxy: ' + size);
-// Size of CollectionProxy: 3
-```
-
-#### `at(k)` {any}
-
-Returns the element in the position `k` of the CollectionProxy.
-
-Example:
-
-```javascript
-var element = _.C([1, 2, 3]).at(0);
-_.info('Element of CollectionProxy at position 0: ' + element);
-// Element of CollectionProxy at position 0: 1
-```
-
-#### `each(callback)` {CollectionProxy}
-
-Iterate each item in the collection. `callback` accepts three arguments: `value`, `key` and `self`. This method will return CollectionProxy itself, so that you can chain methods.
-
-Example:
-
-```javascript
-_.C({a: 1, b: 2, c: 3}).each(function (v, k) {
-  console.info(k, v);
-});
-// a 1
-// b 2
-// c 3
-```
-
-#### `find(callback)` {any}
-
-`find()` finds the first element in the array which passes the test implemented by the provided function.
-
-`callback` accepts three arguments: `value`, `key` and `self`.
-This callback should return `_.none` if not matched, otherwise it could return any object.
-
-`find()` will return an object which has three keys: `key` is the matched element's index/key, `value` is the matched element, and `payload` is the object returned from `callback`.
-
-Example:
-
-```javascript
-var r = _.C([1, 2, 3]).find(function (v) {
-  if (v === 2) {
-    return 'matched!';
-  } else {
-    return _.none;
-  }
-});
-console.info(r);
-// {
-//   key: 1,
-//   value: 2,
-//   payload: 'matched!',
-// }
-```
-
-#### `all(callback)` {Boolean}
-
-`all()` tests whether all elements in the array which pass the test implemented by `callback`. `callback` accepts three arguments: `value`, `key` and `self`.
-
-Example:
-
-```javascript
-var r = _.C([2, 4, 6]).all(function (v) {
-  return v % 2 === 0;
-});
-// r is true
-```
-
-#### `map(callback)` {Array}
-
-`map()` creates a new array with the result of calling `callback` on every element in this array. `callback` accepts three arguments: `value`, `key` and `self`.
-
-Example:
-
-```javascript
-var a = _.C({a: 1, b: 2}).map(function (v, k) {
-  return k + '=' + v;
-});
-// ['a=1', 'b=2']
-```
 
 # Functions
 
