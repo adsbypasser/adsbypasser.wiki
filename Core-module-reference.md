@@ -85,6 +85,8 @@ This function should return `_.none` if not matched, otherwise it could return a
     1. the matched element itself
     2. the object returned from `fn`
 
+If not found, it will return `[_.none, _.none, _.none]`.
+
 Example:
 
 ```javascript
