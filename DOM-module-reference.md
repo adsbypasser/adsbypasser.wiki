@@ -15,11 +15,11 @@ This module provides DOM related feature, almost all AdsBypasser needs are in th
         - [`$.$()`](DOM-module-reference#selector-contextdocument-element-1)
         - [`$.$$()`](DOM-module-reference#selector-contextdocument-nodelist)
         - [`$.remove()`](DOM-module-reference#removeselector-contextdocument-void)
-        - [`$.searchFromScripts()`](DOM-module-reference#searchfromscriptspattern-context-string)
+        - [`$.searchFromScripts()`](DOM-module-reference#searchfromscriptspattern-context-stringarray)
         - [`$.toDOM()`](DOM-module-reference#todomrawhtml-xmldocument)
     + Redirecting
-        - [`$.openImage()`](DOM-module-reference#openimageimageurl-options-void)
-        - [`$.openLink()`](DOM-module-reference#openlinkurl-options-void)
+        - [`$.openImage()`](DOM-module-reference#openimageimageurl-options-promise)
+        - [`$.openLink()`](DOM-module-reference#openlinkurl-options-promise)
     + Utility
         - [`$.window`](DOM-module-reference#window-unsafewindow)
         - [`$.register()`](DOM-module-reference#registerhandler-void)
