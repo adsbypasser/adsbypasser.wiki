@@ -13,7 +13,7 @@ This is the core module, provides some useful basic feature.
     - [`_.partial()`](Core-module-reference#_partialcallback--function)
     - [`_.isString()`](Core-module-reference#_isstringvalue-boolean)
     - [`_.wait()`](Core-module-reference#_waitmsdelay-promise)
-    - [`_.try()`](Core-module-reference#_trymsdelay-fn-promise)
+    - [`_.tryEvery()`](Core-module-reference#_tryeverymsdelay-fn-promise)
     - [`_.nop()`](Core-module-reference#_nop-void)
     - [`_.none`](Core-module-reference#_none-object)
     - [`_.info()`](Core-module-reference#_info-void)
@@ -91,14 +91,14 @@ _.wait(500).then(function () {
 });
 ```
 
-## `_.try(msDelay, fn)` {Promise}
+## `_.tryEvery(msDelay, fn)` {Promise}
 
 Calls `fn` every `msDelay` milliseconds, until the return value of `fn` is not `_.none`, resolves with the returned value.
 
 Example:
 
 ```javascript
-_.try(500, function () {
+_.tryEvery(500, function () {
     var link = findLink();
     if (link) {
         return link;
