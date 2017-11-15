@@ -165,7 +165,7 @@ if (!i) {
 
 ## `$.$$(selector, context=document)` {NodeList}
 
-Same as `$()`, but returns all matched elements. If no element matches `selector`, an empty NodeList returned.
+Same as `$()`, but returns all matched elements. If no element matches `selector`, an empty NodeList is returned.
 
 Example:
 
@@ -177,14 +177,14 @@ s = _.find(s, (script) => {
 // s is the first matched script tag
 ```
 
-## `$.removeNodes(selector, context=document)` {void}
+## `$.remove(selector, context=document)` {void}
 
 Removes all nodes within the `context` that matches the specified group of `selector`.
 
 Example:
 
 ```javascript
-$.removeNodes('iframe');
+$.remove('iframe');
 // removes all iframe
 ```
 
@@ -203,7 +203,7 @@ var redirectURL = $('#redirect', XMLDoc);
 $.openLink(redirectURL);
 ```
 
-## `$.searchScripts(pattern [,context])` {String}
+## `$.searchFromScripts(pattern [,context])` {String}
 
 Finds the first script in the `context` (by default `document`) which is matched by `pattern` and return the matches.
 
@@ -226,11 +226,11 @@ var doc = [
 var XMLDoc = $.toDOM(doc);
 
 // Match in the scripts of the page
-var matches = $.searchScripts('var ads', XMLDoc);
+var matches = $.searchFromScripts('var ads', XMLDoc);
 if (!matches.match(/url=([^&]+)/)) {
   return;
 }
-matches = $.searchScripts(/document\.location\.href="([^"]+)";/, XMLDoc);
+matches = $.searchFromScripts(/document\.location\.href="([^"]+)";/, XMLDoc);
 var redirectURL = matches[1];
 
 $.openLink(redirectURL);
