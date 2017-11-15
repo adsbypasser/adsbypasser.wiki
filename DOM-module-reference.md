@@ -33,7 +33,7 @@ Register an URL handler. `handler` should has these properties:
 
 * `rule` {Array|Function|Object|RegExp|String}
 
-    This property describes URL matching rule. The matching method is depends on types.
+    This property describes URL matching rule. Please look [URL pattern](DOM-module-reference#url-pattern) section for a detailed information.
 
 * `start(match_result)` {void}
 
