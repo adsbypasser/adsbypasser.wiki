@@ -57,7 +57,7 @@ $.register({
   rule: {
     host: /(example)\.com$/,
   },
-  ready: function (parts) {
+  async ready (parts) {
     _.info(parts.host[1]);
     // 'example'
   },
@@ -66,7 +66,7 @@ $.register({
 // String
 $.register({
   rule: 'http://example.com/*',
-  ready: function () {
+  async ready () {
   },
 });
 
@@ -76,7 +76,7 @@ $.register({
     'http://example.com/*',
     'http://another.example.com/*',
   ],
-  start: function () {
+  async start () {
   },
 });
 ```
@@ -100,7 +100,7 @@ Example:
 ```
 
 ```javascript
-var i = $('#dom-id');
+let i = $('#dom-id');
 // i is the div element
 ```
 
@@ -111,7 +111,7 @@ Same as `$()`, but returns `null` instead of throw exception if not found.
 Example:
 
 ```javascript
-var i = $.$('img');
+let i = $.$('img');
 if (!i) {
   /* other action */;
 }
@@ -149,12 +149,12 @@ Converts the `rawHTML` text to an XMLDocument object that can be used with stand
 Example:
 
 ```javascript
-var doc = '<html><body><a id="redirect" href="http://example.org">Redirect</a></body></html>';
+let doc = '<html><body><a id="redirect" href="http://example.org">Redirect</a></body></html>';
 // Convert our raw HTML to an XMLDocument for easier parsing
-var XMLDoc = $.toDOM(doc);
-var redirectURL = $('#redirect', XMLDoc);
+let XMLDoc = $.toDOM(doc);
+let redirectURL = $('#redirect', XMLDoc);
 
-$.openLink(redirectURL);
+await $.openLink(redirectURL);
 ```
 
 ## `$.searchFromScripts(pattern [,context])` {String|Array}
@@ -168,7 +168,7 @@ If `pattern` is not a `RegExp` nor a string, or given `pattern` not found, retur
 Example:
 
 ```javascript
-var doc = [
+let doc = [
   '<html>',
   '<head>',
   '<script>document.location.href="http://example.org";</script>',
@@ -177,17 +177,17 @@ var doc = [
   '</html>',
 ];
 // Create a fake page for the example
-var XMLDoc = $.toDOM(doc);
+let XMLDoc = $.toDOM(doc);
 
 // Match in the scripts of the page
-var matches = $.searchFromScripts('var ads', XMLDoc);
+let matches = $.searchFromScripts('var ads', XMLDoc);
 if (!matches.match(/url=([^&]+)/)) {
   return;
 }
 matches = $.searchFromScripts(/document\.location\.href="([^"]+)";/, XMLDoc);
-var redirectURL = matches[1];
+let redirectURL = matches[1];
 
-$.openLink(redirectURL);
+await $.openLink(redirectURL);
 ```
 
 ## `$.openLink(url, [options])` {Promise}
@@ -209,22 +209,22 @@ If this key is set, the request will use POST, otherwise use GET.
 Examples:
 
 ```javascript
-var redirecter = $('a');
-$.openLink(redirecter.href);
+let redirecter = $('a');
+await $.openLink(redirecter.href);
 // will open a link that will redirect to the website, it checks the referer so we need to use this function
 ```
 
 ```javascript
-var a = $('a');
-$.openLink(a.href, {
+let a = $('a');
+await $.openLink(a.href, {
   referer: false,
 });
 // will redirect to the link without Referer
 ```
 
 ```javascript
-var f = $('form');
-$.openLink(f.action, {
+let f = $('form');
+await $.openLink(f.action, {
   post: {},
 });
 // POST to form target
@@ -249,8 +249,8 @@ If it is `true`, HTTP `Referer` header will be sent. **Defaults to false**.
 Example:
 
 ```javascript
-var img = $('img');
-$.openImage(img.src);
+let img = $('img');
+await $.openImage(img.src);
 // will redirect to the image
 ```
 
@@ -265,14 +265,12 @@ Returns a [Promise], which has an extra method: `abort()`, used for canceling th
 Example:
 
 ```javascript
-$.post('/ajax', {
+let text = await $.post('/ajax', {
   args: {
     lid: 123,
     oid: 456,
   },
   opt: 'make_log',
-}).then(function (text) {
-  // parse this text
 });
 // POST /ajax?args%5Blid%5D=123&args%5Boid%5D=456&opt=make_log
 ```
@@ -288,13 +286,11 @@ Returns a [Promise], which has an extra method: `abort()`, used for canceling th
 Example:
 
 ```javascript
-$.get('/frame', {
+let text = await $.get('/frame', {
   frameinfo: {
     id: 123,
     number: 456,
   },
-}).then(function (text) {
-  // parse this text
 });
 // GET /frame?frameinfo%5Bid%5D=123&frameinfo%5Bnumber%5D=456
 ```
