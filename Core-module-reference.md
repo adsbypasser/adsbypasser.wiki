@@ -11,6 +11,8 @@ This is the core module, provides some useful basic feature.
             * [`message`](Core-module-reference#message-string)
 * [Functions](Core-module-reference#functions)
     - [`_.partial()`](Core-module-reference#_partialcallback--function)
+    - [`_.find()`](Core-module-reference#_findcollection-fn-array)
+    - [`_.forEach()`](Core-module-reference#_foreachcollection-fn-void)
     - [`_.isString()`](Core-module-reference#_isstringvalue-boolean)
     - [`_.wait()`](Core-module-reference#_waitmsdelay-promise)
     - [`_.tryEvery()`](Core-module-reference#_tryeverymsdelay-fn-promise)
