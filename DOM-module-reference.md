@@ -1,4 +1,4 @@
-This module provides DOM related feature, almost all AdsBypasser needs is in this module.
+This module provides DOM related feature, almost all AdsBypasser needs are in this module.
 
 # Table Of Contents
 
