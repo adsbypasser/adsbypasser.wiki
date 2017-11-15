@@ -24,6 +24,8 @@ This module provides DOM related feature, almost all AdsBypasser needs are in th
         - [`$.window`](DOM-module-reference#window-unsafewindow)
         - [`$.register()`](DOM-module-reference#registerhandler-void)
         - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
+* [Concept](DOM-module-reference#concept)
+    * [URL pattern](DOM-module-reference#url-pattern)
 
 # Functions
 
