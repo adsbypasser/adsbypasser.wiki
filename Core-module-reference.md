@@ -101,6 +101,21 @@ console.info(index, value, rv);
 // 1, 2, matched!
 ```
 
+## `_.forEach(collection, fn)` {void}
+
+Iterate items in `collection`. `fn` accepts three arguments: `value`, `key` and `self`.
+
+Example:
+
+```javascript
+_.forEach({a: 1, b: 2, c: 3}, (v, k) => {
+  console.info(k, v);
+});
+// a 1
+// b 2
+// c 3
+```
+
 ## `_.isString(value)` {Boolean}
 
 Determines given value is a `String`.
