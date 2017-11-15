@@ -21,7 +21,6 @@ This module provides DOM related feature, almost all AdsBypasser needs are in th
         - [`$.openImage()`](DOM-module-reference#openimageimageurl-options-void)
         - [`$.openLink()`](DOM-module-reference#openlinkurl-options-void)
     + Utility
-        - [`$.captcha()`](DOM-module-reference#captchaimgsrc-cb-string)
         - [`$.window`](DOM-module-reference#window-unsafewindow)
         - [`$.register()`](DOM-module-reference#registerhandler-void)
         - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
@@ -363,24 +362,6 @@ $.setCookie('user', 'true');
 ## `$.resetCookies()` {void}
 
 Removes (expires) all cookies.
-
-
-## `$.captcha(imgSrc, cb)` {String}
-
-Perform an OCR on the image located at `imgSrc` and return the captcha string to the callback `cb`.
-
-Example:
-
-```javascript
-var captchaSrc = $('img').src;
-$.captcha(captchaSrc, 
-   function(captchaString) {
-      // Fill the field with the capcha string
-      $('form > input#captcha').value = captchaString;
-      $('form').submit();
-   }
-);
-```
 
 ## `$.removeAllTimer()` {void}
 
