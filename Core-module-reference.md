@@ -7,11 +7,9 @@ This is the core module, provides some useful basic feature.
         + [Constructors](Core-module-reference#constructors)
             * [`_.AdsBypasserError()`](Core-module-reference#_adsbypassererrormessage)
         + [Properties](Core-module-reference#properties)
-            * [`super`](Core-module-reference#super-function-static)
             * [`name`](Core-module-reference#name-string)
             * [`message`](Core-module-reference#message-string)
 * [Functions](Core-module-reference#functions)
-    - [`_.T()`](Core-module-reference#_ttemplate-function)
     - [`_.P()`](Core-module-reference#_pcallback--function)
     - [`_.parseJSON()`](Core-module-reference#_parsejsonjson-object)
     - [`_.isString()`](Core-module-reference#_isstringvalue-boolean)
@@ -50,11 +48,6 @@ Subclasses should chain this constructor.
 
 ### Properties
 
-#### `super` {Function} *static*
-
-This property keeps super class.
-If `super` is `null`, this means the class is not a subclass.
-
 #### `name` {String}
 
 The name of this exception.
@@ -65,24 +58,9 @@ The error message.
 
 # Functions
 
-## `_.T(template)` {Function}
+## `_.partial(callback, [...])` {Function}
 
-Compile `template` to a template function. You can use `'{index}'` or `'{key}'` as placeholder.
-
-Example:
-
-```javascript
-var t = _.T('{0} is {1}');
-t(1, 'one');
-// '1 is one'
-t = _.T('{name} is {gender}');
-t({name: 'Bob', gender: 'male'});
-// 'Bob is male'
-```
-
-## `_.P(callback, [...])` {Function}
-
-`_.P` returns a new function that partially applies arguments on `callback`.
+`_.partial` returns a new function that partially applies arguments on `callback`.
 
 Example:
 
@@ -90,7 +68,7 @@ Example:
 function sum3 (a, b, c) {
   return a + b + c;
 }
-var sum1 = _.P(sum3, 1, 2);
+var sum1 = _.partial(sum3, 1, 2);
 sum1(3);
 // same as sum3(1, 2, 3)
 ```
