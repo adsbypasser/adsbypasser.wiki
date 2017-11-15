@@ -203,7 +203,7 @@ var redirectURL = $('#redirect', XMLDoc);
 $.openLink(redirectURL);
 ```
 
-## `$.searchFromScripts(pattern [,context])` {String}
+## `$.searchFromScripts(pattern [,context])` {String|Array}
 
 Finds the first script in the `context` (by default `document`) which is matched by `pattern` and return the matches.
 
@@ -236,7 +236,7 @@ var redirectURL = matches[1];
 $.openLink(redirectURL);
 ```
 
-## `$.openLink(url, [options])` {void}
+## `$.openLink(url, [options])` {Promise}
 
 Redirect to `url`.
 
@@ -276,7 +276,7 @@ $.openLink(f.action, {
 // POST to form target
 ```
 
-## `$.openImage(imageUrl, [options])` {void}
+## `$.openImage(imageUrl, [options])` {Promise}
 
 Redirect to the image `imageUrl`.
 
