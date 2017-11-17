@@ -22,7 +22,6 @@ This module provides DOM related feature, almost all AdsBypasser needs are in th
         - [`$.openLink()`](DOM-module-reference#openlinkurl-options-promise)
     + Utility
         - [`$.window`](DOM-module-reference#window-unsafewindow)
-        - [`$.register()`](DOM-module-reference#registerhandler-void)
         - [`$.removeAllTimer()`](DOM-module-reference#removealltimer-void)
 
 # Functions
