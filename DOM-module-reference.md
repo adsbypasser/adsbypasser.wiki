@@ -345,7 +345,7 @@ $.window.aFunction([1,2,3], {a: 'b'});
 
 ## URL pattern
 
-The URL pattern used in `$.register` can be the following types.
+The URL pattern used in `_.register` can be the following types.
 
 ### Array
 
