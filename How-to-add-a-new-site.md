@@ -7,22 +7,20 @@ If you want to add `example.com`, which is a short-link site, you should create 
 Example:
 
 ```javascript
-$.register({
+_.register({
   rule: {
     host: /example\.com$/,
   },
-  ready: function () {
-    'use strict';
-
-    var a = $('#skip');
-    $.openLink(a.href);
+  async ready () {
+    let a = $('#skip');
+    await $.openLink(a.href);
   },
 });
 ```
 
 When you register a new handler for this site, **AdsBypasser** provides two convenient modules, `_` and `$`, for writing less code.
 
-You should register handler by `$.register`, which takes an object as an argument. In this example, we give it two properties: `rule` and `ready`.
+You should register handler by `_.register`, which takes an object as an argument. In this example, we give it two properties: `rule` and `ready`.
 
 `rule` describes how to match this site. In this example, it is an object with `host` property, which means that `location.hostname` must match the given regular expression.
 
