@@ -281,4 +281,4 @@ A match string described in [Match Patterns - Google Chrome][1].
 The URL will pass to handlers.
 
 
-[1]: http://developer.chrome.com/extensions/match_patterns.html
+[1]: https://developer.chrome.com/extensions/match_patterns
