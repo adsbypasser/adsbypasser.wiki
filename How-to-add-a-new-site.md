@@ -22,7 +22,7 @@ When you register a new handler for this site, **AdsBypasser** provides two conv
 
 You should register handler by `_.register`, which takes an object as an argument. In this example, we give it two properties: `rule` and `ready`.
 
-`rule` describes how to match this site. In this example, it is an object with `host` property, which means that `location.hostname` must match the given regular expression.
+`rule` describes how to match this site. In this example, it is an object with `host` property, which means that `location.hostname` must match the given regular expression. For more information about how to write `rule`, please see [URL pattern](DOM-module-reference#url-pattern).
 
 `ready` describes what actions should be done when the matched page has been parsed. You could use `$` to grab HTML element on the page. `$` supports CSS3 selector.
 
