@@ -20,7 +20,7 @@ This is the core module, provides some useful basic feature.
     - [`_.none`](Core-module-reference#_none-object)
     - [`_.info()`](Core-module-reference#_info-void)
     - [`_.warn()`](Core-module-reference#_warn-void)
-    - [`_.register()`](Core-module-reference#registerhandler-void)
+    - [`_.register()`](Core-module-reference#_registerhandler-void)
 * [Concept](Core-module-reference#concept)
     * [URL pattern](Core-module-reference#url-pattern)
 
@@ -181,7 +181,7 @@ Register an URL handler. `handler` should has these properties:
 
 * `rule` {Array|Function|Object|RegExp|String}
 
-    This property describes URL matching rule. Please look [URL pattern](DOM-module-reference#url-pattern) section for a detailed information.
+    This property describes URL matching rule. Please look [URL pattern](Core-module-reference#url-pattern) section for a detailed information.
 
 * `start(match_result)` {void}
 
@@ -199,7 +199,7 @@ Example:
 
 ```javascript
 // Object
-$.register({
+_.register({
   rule: {
     host: /(example)\.com$/,
   },
@@ -210,14 +210,14 @@ $.register({
 });
 
 // String
-$.register({
+_.register({
   rule: 'http://example.com/*',
   async ready () {
   },
 });
 
 // Array
-$.register({
+_.register({
   rule: [
     'http://example.com/*',
     'http://another.example.com/*',
