@@ -1,4 +1,4 @@
-To build (combine) these script files, you will need [Node.js] and [npm].
+To build (combine) these script files, you will need [Node.js].
 
 Once you are ready, use `npm` to install **AdsBypasser**'s dependency:
 
@@ -38,4 +38,3 @@ The file `dest/adsbypasser.user.js` is what you need, you can now install this s
 
 
 [Node.js]: http://nodejs.org/
-[npm]: https://npmjs.org/
