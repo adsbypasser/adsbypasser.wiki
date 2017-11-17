@@ -20,8 +20,9 @@ This is the core module, provides some useful basic feature.
     - [`_.none`](Core-module-reference#_none-object)
     - [`_.info()`](Core-module-reference#_info-void)
     - [`_.warn()`](Core-module-reference#_warn-void)
-* [Concept](DOM-module-reference#concept)
-    * [URL pattern](DOM-module-reference#url-pattern)
+    - [`_.register()`](Core-module-reference#registerhandler-void)
+* [Concept](Core-module-reference#concept)
+    * [URL pattern](Core-module-reference#url-pattern)
 
 # Classes
 
