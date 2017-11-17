@@ -39,16 +39,16 @@ For example:
 (function () {
   'use strict';
 
-  function commonRunner () {
+  async function commonRunner () {
     // do something
   }
 
-  $.register({
+  _.register({
     rule: /first pattern/,
     ready: commonRunner,
   });
 
-  $.register({
+  _.register({
     rule: /second pattern/,
     ready: commonRunner,
   });
