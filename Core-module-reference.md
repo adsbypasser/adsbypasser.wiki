@@ -171,3 +171,55 @@ _.tryEvery(500, function () {
 ## `_.warn([...])` {void}
 
 `_.warn` is a wrapper of `console.warn` and adds `'NoPicAds: '` in front of the message.
+
+## `_.register(handler)` {void}
+
+Register an URL handler. `handler` should has these properties:
+
+* `rule` {Array|Function|Object|RegExp|String}
+
+    This property describes URL matching rule. Please look [URL pattern](DOM-module-reference#url-pattern) section for a detailed information.
+
+* `start(match_result)` {void}
+
+    This function will call immediately, before DOM parsing and any external resource loading.
+
+    The content of `match_result` is depends on `rule`.
+
+* `ready(match_result)` {void}
+
+    This function will call after DOM parsed.
+
+    The content of `match_result` is depends on `rule`.
+
+Example:
+
+```javascript
+// Object
+$.register({
+  rule: {
+    host: /(example)\.com$/,
+  },
+  async ready (parts) {
+    _.info(parts.host[1]);
+    // 'example'
+  },
+});
+
+// String
+$.register({
+  rule: 'http://example.com/*',
+  async ready () {
+  },
+});
+
+// Array
+$.register({
+  rule: [
+    'http://example.com/*',
+    'http://another.example.com/*',
+  ],
+  async start () {
+  },
+});
+```
