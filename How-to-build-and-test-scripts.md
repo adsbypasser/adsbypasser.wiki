@@ -34,7 +34,7 @@ File "dest/adsbypasser.user.js" created.
 Done, without errors.
 ```
 
-The file `dest/adsbypasser.user.js` is what you need, you can now install this script into your browser and make some test.
+The file `build/adsbypasser.full.es7.user.js` is what you need, you can now install this script into your browser and make some test.
 
 
 [Node.js]: http://nodejs.org/
