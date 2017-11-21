@@ -20,9 +20,3 @@
     **AdsBypasser** will directly open the image by browser if the
     current site is an image hosting site.
     If you turn this off, **AdsBypasser** will only work on sites that shorten links.
-
-* External server support (default: off)
-
-    **AdsBypasser** will send requests to an external server, because browser-side
-    JavaScript can not solve some problems (e.g.: captcha).
-    This is not enabled by default because of privacy concern.
