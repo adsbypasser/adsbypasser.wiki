@@ -12,7 +12,7 @@ If you want us to support a new browser / userscript manager, please file an iss
 * Mozilla Firefox
     * 57+
         * [GreaseMonkey 4.0+]
-    * 30+
+    * 30~56
         * [GreaseMonkey 3.0+]
         * [GreaseMonkey 2.0+]
     * 24~29
