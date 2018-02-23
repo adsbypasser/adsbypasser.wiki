@@ -17,6 +17,6 @@
 
 * Redirect image (default: on)
 
-    **AdsBypasser** will directly open the image by browser if the
+    **AdsBypasser** will directly open the image in your browser if the
     current site is an image hosting site.
     If you turn this off, **AdsBypasser** will only work on sites that shorten links.
