@@ -282,3 +282,21 @@ The URL will pass to handlers.
 
 
 [1]: https://developer.chrome.com/extensions/match_patterns
+
+
+## `_.evil(script)` {Any}
+
+A semi-sandboxed `eval` function.
+
+Example:
+
+```javascript
+// script on the page
+const rawText = 'GM_getValue('...')';
+
+// blocked by eslint
+eval(rawText);
+
+// should throw exception talking about GM_getValue is undefined
+_.evil(rawText);
+```
