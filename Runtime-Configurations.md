@@ -12,15 +12,13 @@
 
 * Scale image (default: enabled)
 
-    enabled  => **AdsBypasser** will directly open the image in your browser if the current site
-    is an image hosting site.
+    enabled  => Will directly open the image in your browser if the current site is an image hosting site.
 		
     disabled => **AdsBypasser** will only work on sites that shorten links.
 
 * Redirect image (default: enabled)
 
-    enabled  => Image will scale to fit your screen size. You can still toggle the image size by
-    clicking on the image.
+    enabled  => Image will scale to fit your screen size. You can still toggle the image size by clicking on the image.
 
     disabled => **AdsBypasser** will not adjust that for you.
 
