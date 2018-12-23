@@ -1,22 +1,26 @@
-* Align to center (default: on)
+* Align to center (default: enabled)
 
-    Image will align to the center of screen.
-    If you turn it off, **AdsBypasser** will not adjust that for you.
+    enabled  => Image will align to the center of screen.
 
-* Change background (default: on)
+    disabled => **AdsBypasser** will not adjust that for you.
 
-    Image page will have a dark background, just like the theme used in
-    Mozilla Firefox.
-    If you turn it off, **AdsBypasser** will not adjust that for you.
+* Change background (default: enabled)
 
-* Scale image (default: on)
+    enabled  => Image page will have a dark background, just like the theme used in Mozilla Firefox
+		
+    disabled => **AdsBypasser** will not adjust that for you.
 
-    Image will scale to fit your screen size.
-    You can still toggle the image size by clicking on the image.
-    If you turn this off, **AdsBypasser** will not adjust that for you.
+* Scale image (default: enabled)
 
-* Redirect image (default: on)
+    enabled  => **AdsBypasser** will directly open the image in your browser if the current site
+    is an image hosting site.
+		
+    disabled => **AdsBypasser** will only work on sites that shorten links.
 
-    **AdsBypasser** will directly open the image in your browser if the
-    current site is an image hosting site.
-    If you turn this off, **AdsBypasser** will only work on sites that shorten links.
+* Redirect image (default: enabled)
+
+    enabled  => Image will scale to fit your screen size. You can still toggle the image size by
+    clicking on the image.
+
+    disabled => **AdsBypasser** will not adjust that for you.
+
