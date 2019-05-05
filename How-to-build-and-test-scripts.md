@@ -1,15 +1,15 @@
 To build (combine) these script files, you will need [Node.js] and [yarn].
 
-Once you are ready, use `npm` to install **AdsBypasser**'s dependency:
+Once you are ready, use `yarn` to install **AdsBypasser**'s dependency:
 
 ```plain
-$ npm install
+$ yarn install
 ```
 
-Now you can use `npm` command to build **AdsBypasser**:
+Now you can use `yarn` command to build **AdsBypasser**:
 
 ```plain
-$ npm run build
+$ yarn build
 ```
 
 You will see some message like this:
@@ -34,7 +34,7 @@ File "dest/adsbypasser.user.js" created.
 Done, without errors.
 ```
 
-The file `build/adsbypasser.full.es7.user.js` is what you need, you can now install this script into your browser and make some test.
+The file `dist/adsbypasser.full.es7.user.js` is what you need, you can now install this script into your browser and make some test.
 
 
 [Node.js]: https://nodejs.org/
