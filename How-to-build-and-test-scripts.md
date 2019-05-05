@@ -1,4 +1,4 @@
-To build (combine) these script files, you will need [Node.js].
+To build (combine) these script files, you will need [Node.js] and [yarn].
 
 Once you are ready, use `npm` to install **AdsBypasser**'s dependency:
 
@@ -37,4 +37,5 @@ Done, without errors.
 The file `build/adsbypasser.full.es7.user.js` is what you need, you can now install this script into your browser and make some test.
 
 
-[Node.js]: http://nodejs.org/
+[Node.js]: https://nodejs.org/
+[yarn]: https://yarnpkg.com/
