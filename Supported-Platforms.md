@@ -6,33 +6,30 @@ If you want us to support a new browser / userscript manager, please file an iss
 
 ***
 * Google Chrome
-    * 32+
-        * [TamperMonkey]
-        * [ViolentMonkey for Chromium]
+    * [TamperMonkey for Chrome]
+    * [ViolentMonkey for Chrome]
+* Microsoft Edge
+    * [TamperMonkey for Edge]
+    * [ViolentMonkey for Edge]
 * Mozilla Firefox
-    * 57+
-        * [GreaseMonkey 4.0+]
-    * 30~56
-        * [GreaseMonkey 3.0+]
-        * [GreaseMonkey 2.0+]
-    * 24~29
-        * [GreaseMonkey 1.15]
+    * [GreaseMonkey]
+    * [TamperMonkey]
+    * [ViolentMonkey]
 * Opera
-    * 28+
-        * [ViolentMonkey for Opera]
+    * [TamperMonkey for Opera]
 * Safari
-    * 8+
-        * [TamperMonkey Safari]
-* Midori
-    * All versions
-        * [User scripts and styles]
+    * 6-11
+         * [TamperMonkey Legacy]
+    * 12+
+         * [TamperMonkey for Safari]
 
-[TamperMonkey]: https://chrome.google.com/webstore/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo
-[TamperMonkey Safari]: https://safari.tampermonkey.net/tampermonkey.safariextz
-[ViolentMonkey for Opera]: https://addons.opera.com/en/extensions/details/violent-monkey/
-[ViolentMonkey for Chromium]: https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag
-[GreaseMonkey 1.15]: https://addons.mozilla.org/firefox/addon/greasemonkey/versions/1.15.1-signed
-[GreaseMonkey 2.0+]: https://addons.mozilla.org/firefox/addon/greasemonkey/versions/2.3.1-signed
-[GreaseMonkey 3.0+]: https://addons.mozilla.org/firefox/addon/greasemonkey/versions/3.17
-[GreaseMonkey 4.0+]: https://addons.mozilla.org/firefox/addon/greasemonkey/
-[User scripts and styles]: http://midori-browser.org/faqs/#user_scripts_and_styles
+[TamperMonkey for Chrome]: https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo
+[ViolentMonkey for Chrome]: https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag
+[TamperMonkey for Edge]: https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd
+[ViolentMonkey for Edge]: https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao
+[GreaseMonkey]: https://addons.mozilla.org/firefox/addon/greasemonkey/
+[TamperMonkey]: https://addons.mozilla.org/firefox/addon/tampermonkey/
+[ViolentMonkey]: https://addons.mozilla.org/firefox/addon/violentmonkey/
+[TamperMonkey for Opera]: https://addons.opera.com/en/extensions/details/tampermonkey-beta/
+[TamperMonkey for Safari]: https://apps.apple.com/us/app/tampermonkey/id1482490089
+[TamperMonkey Legacy]: https://data.tampermonkey.net/tampermonkey_latest.safariextz
