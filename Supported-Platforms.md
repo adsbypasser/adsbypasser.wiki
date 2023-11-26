@@ -6,22 +6,23 @@ If you want us to support a new browser / userscript manager, please file an iss
 
 ***
 * Google Chrome
-    * [TamperMonkey for Chrome]
-    * [ViolentMonkey for Chrome]
+     * [TamperMonkey for Chrome]
+     * [ViolentMonkey for Chrome]
 * Microsoft Edge
-    * [TamperMonkey for Edge]
-    * [ViolentMonkey for Edge]
+     * [TamperMonkey for Edge]
+     * [ViolentMonkey for Edge]
 * Mozilla Firefox
-    * [GreaseMonkey]
-    * [TamperMonkey]
-    * [ViolentMonkey]
+     * [GreaseMonkey]
+     * [TamperMonkey]
+     * [ViolentMonkey]
 * Opera
-    * [TamperMonkey for Opera]
+     * [TamperMonkey for Opera]
 * Safari
-    * 6-11
-         * [TamperMonkey Legacy]
-    * 12+
-         * [TamperMonkey for Safari]
+     * 6-11
+       * [TamperMonkey Legacy]
+     * 12+
+       * [TamperMonkey for Safari]
+* Midori
 
 [TamperMonkey for Chrome]: https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo
 [ViolentMonkey for Chrome]: https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag
