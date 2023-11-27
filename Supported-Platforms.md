@@ -11,6 +11,7 @@ If you want us to support a new browser / userscript manager, please file an iss
 * Microsoft Edge
      * [TamperMonkey for Edge]
      * [ViolentMonkey for Edge]
+* Midori
 * Mozilla Firefox
      * [GreaseMonkey]
      * [TamperMonkey]
@@ -22,7 +23,6 @@ If you want us to support a new browser / userscript manager, please file an iss
        * [TamperMonkey Legacy]
      * 12+
        * [TamperMonkey for Safari]
-* Midori
 
 [TamperMonkey for Chrome]: https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo
 [ViolentMonkey for Chrome]: https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag
