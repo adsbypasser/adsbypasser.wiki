@@ -20,10 +20,7 @@ If you want us to support a new browser / userscript manager, please file an iss
 * Opera
      * [TamperMonkey for Opera]
 * Safari
-     * 6-11
-       * [TamperMonkey Legacy]
-     * 12+
-       * [TamperMonkey for Safari]
+     * [TamperMonkey for Safari]
 
 [TamperMonkey for Chrome]: https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo
 [ViolentMonkey for Chrome]: https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag
@@ -35,4 +32,3 @@ If you want us to support a new browser / userscript manager, please file an iss
 [ViolentMonkey]: https://addons.mozilla.org/firefox/addon/violentmonkey/
 [TamperMonkey for Opera]: https://addons.opera.com/en/extensions/details/tampermonkey-beta/
 [TamperMonkey for Safari]: https://apps.apple.com/us/app/tampermonkey/id1482490089
-[TamperMonkey Legacy]: https://data.tampermonkey.net/tampermonkey_latest.safariextz
