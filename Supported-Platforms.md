@@ -11,8 +11,6 @@ If you want us to support a new browser / userscript manager, please file an iss
 * Microsoft Edge
      * [TamperMonkey for Edge]
      * [ViolentMonkey for Edge]
-* Midori
-     * [Extensions in Midori]
 * Mozilla Firefox
      * [GreaseMonkey]
      * [TamperMonkey]
@@ -26,7 +24,6 @@ If you want us to support a new browser / userscript manager, please file an iss
 [ViolentMonkey for Chrome]: https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag
 [TamperMonkey for Edge]: https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd
 [ViolentMonkey for Edge]: https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao
-[Extensions in Midori]: https://astian.org/midori-en/use-mozilla-extensions-in-midori-browser/
 [GreaseMonkey]: https://addons.mozilla.org/firefox/addon/greasemonkey/
 [TamperMonkey]: https://addons.mozilla.org/firefox/addon/tampermonkey/
 [ViolentMonkey]: https://addons.mozilla.org/firefox/addon/violentmonkey/
