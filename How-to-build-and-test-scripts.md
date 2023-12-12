@@ -9,7 +9,7 @@ npm install
 Now you can use `npm` command to build **AdsBypasser**:
 
 ```plain
-npm build
+npm run build
 ```
 
 The file `dist/adsbypasser.full.es7.user.js` is what you need, you can now install this script into your browser and make some tests.
