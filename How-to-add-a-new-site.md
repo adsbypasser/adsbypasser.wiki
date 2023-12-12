@@ -1,5 +1,5 @@
 Scripts of each site are placed in `src/sites`.
-We have four categories of sites: `image`, `link`, `file`, `paste`.
+We have three categories of sites: `file`, `image`, and `link`.
 Please place the script to the right categories.
 
 If you want to add `example.com`, which is a short-link site, you should create a script in `src/sites/link/example.com.js`.
