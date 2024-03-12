@@ -1,0 +1,5 @@
+* let a = $('a');
+await $.openLink(a.href, {
+  referer: false,
+});
+// will redirect to the link without Referer
