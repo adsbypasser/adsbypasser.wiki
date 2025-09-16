@@ -1,24 +1,25 @@
-* Align to center (default: enabled)
+## Editing Runtime Configurations
 
-    enabled  => Image will align to the center of screen.
+These options let you customize how AdsBypasser behaves when viewing images.
 
-    disabled => **AdsBypasser** will not adjust that for you.
+### Align Center (default: enabled)
+- **Enabled:** Image is centered on the page.  
+- **Disabled:** No alignment changes are applied.  
 
-* Change background (default: enabled)
+### Change Background (default: enabled)
+- **Enabled:** Image page uses a dark background, similar to Firefox’s image viewer.  
+- **Disabled:** Background is left unchanged.  
 
-    enabled  => Image page will have a dark background, just like the theme used in Mozilla Firefox
-		
-    disabled => **AdsBypasser** will not adjust that for you.
+### Scale Image (default: enabled)
+- **Enabled:** Image scales to fit your screen size. You can still click the image to toggle its size.  
+- **Disabled:** No scaling is applied; the image displays at its original size.  
 
-* Scale image (default: enabled)
+### Redirect Image (default: enabled)
+- **Enabled:** Images on hosting sites open directly, skipping extra pages.  
+- **Disabled:** Only link shorteners are bypassed; image hosts behave normally.  
 
-    enabled  => Image will scale to fit your screen size. You can still toggle the image size by clicking on the image.
-
-    disabled => **AdsBypasser** will not adjust that for you.
-
-* Redirect image (default: enabled)
-
-    enabled  => Will directly open the image in your browser if the current site is an image hosting site.
-		
-    disabled => **AdsBypasser** will only work on sites that shorten links.
-
+### Log Level (default: 1)
+Controls how much debug information appears in the browser’s developer console:  
+- `0`: No logs.  
+- `1`: Logs only for supported/affected sites.  
+- `2`: Logs on all sites.  
