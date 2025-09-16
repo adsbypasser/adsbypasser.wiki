@@ -1,15 +1,26 @@
+# AdsBypasser Wiki
+
+Welcome to the AdsBypasser Wiki!  
+Here you'll find documentation, guides, and reference materials to help you use, configure, and contribute to AdsBypasser.
+
+---
+
 ## FAQ
 
-* [[Supported Platforms]]
-* [[Runtime Configurations]]
+* [[Supported Platforms]] — Check which browsers and userscript managers are supported.
+* [[Runtime Configurations]] — Learn how to customize AdsBypasser behavior.
 
-## Get involved
+---
 
-* [[How to add a new site]]
-* [[How to build and test scripts]]
-* [[Policy]]
+## Get Involved
 
-### API reference
+* [[How to add a new site]] — Guide for contributing new site handlers.
+* [[How to build and test scripts]] — Instructions for development and testing.
+* [[Policy]] — Project policies and contribution guidelines.
 
-* [[Core module reference]]
-* [[DOM module reference]]
+---
+
+### API Reference
+
+* [[Core module reference]] — Detailed documentation of the core module.
+* [[DOM module reference]] — Documentation of DOM-related helper functions.
