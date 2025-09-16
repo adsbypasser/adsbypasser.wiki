@@ -1,31 +1,19 @@
-You will find on this page the list of the supported browsers.
-If you want us to support a new browser / userscript manager, please file an issue.
+## Supported Platforms
 
-1. Basically operating systems do not make differences.
-2. If you are using a derived browser that uses its own version number, please convert it back to the official one.
+AdsBypasser supports a wide range of browsers and userscript managers across various operating systems. If you're using a derived browser with its own version number, please revert to the official one for compatibility.
 
-***
-* Google Chrome
-     * [TamperMonkey for Chrome]
-     * [ViolentMonkey for Chrome]
-* Microsoft Edge
-     * [TamperMonkey for Edge]
-     * [ViolentMonkey for Edge]
-* Mozilla Firefox
-     * [GreaseMonkey]
-     * [TamperMonkey]
-     * [ViolentMonkey]
-* Opera
-     * [TamperMonkey for Opera]
-* Safari
-     * [TamperMonkey for Safari]
+### Browsers and Userscript Managers
 
-[TamperMonkey for Chrome]: https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo
-[ViolentMonkey for Chrome]: https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag
-[TamperMonkey for Edge]: https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd
-[ViolentMonkey for Edge]: https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao
-[GreaseMonkey]: https://addons.mozilla.org/firefox/addon/greasemonkey/
-[TamperMonkey]: https://addons.mozilla.org/firefox/addon/tampermonkey/
-[ViolentMonkey]: https://addons.mozilla.org/firefox/addon/violentmonkey/
-[TamperMonkey for Opera]: https://addons.opera.com/en/extensions/details/tampermonkey-beta/
-[TamperMonkey for Safari]: https://apps.apple.com/us/app/tampermonkey/id1482490089
+| Browser              | Supported Userscript Managers                                                                 |
+|----------------------|------------------------------------------------------------------------------------------------|
+| **Google Chrome**    | [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?pli=1), [ViolentMonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) |
+| **Microsoft Edge**   | [Tampermonkey](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd), [ViolentMonkey](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao) |
+| **Mozilla Firefox**  | [GreaseMonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/), [ViolentMonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) |
+| **Opera**            | [Tampermonkey](https://addons.opera.com/en/extensions/details/tampermonkey-beta/) |
+| **Safari**           | [Tampermonkey](https://apps.apple.com/us/app/tampermonkey-classic/id1482490089?mt=12) |
+
+*Note: Operating systems do not affect compatibility. If you need support for a new browser or userscript manager, please file an issue.*
+
+---
+
+For more information, visit the [AdsBypasser GitHub repository](https://github.com/adsbypasser/adsbypasser).
