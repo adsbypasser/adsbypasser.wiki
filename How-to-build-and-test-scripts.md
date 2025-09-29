@@ -8,7 +8,7 @@ To contribute to or modify AdsBypasser, you'll need to build the userscript from
 
 Before you begin, ensure you have the following installed:
 
-- **[Node.js](https://nodejs.org/)** (version 18.x or higher recommended)
+- **[Node.js](https://nodejs.org/)** (version 20.x or higher recommended)
 - **[Git](https://git-scm.com/)** (for version control)
 - **[npm](https://www.npmjs.com/)** (Node.js package manager, comes with Node.js)
 - **A userscript manager** such as:
@@ -44,7 +44,7 @@ To compile the userscript:
 ```bash
 npm run build
 ```
-This command generates the combined userscript at `dist/adsbypasser.full.es7.user.js`.
+This command generates the combined userscript at `dist/adsbypasser.full.user.js` and `dist/adsbypasser.lite.user.js`.
 
 This is the file you'll install into your userscript manager.
 
@@ -55,7 +55,7 @@ This is the file you'll install into your userscript manager.
 ### Manual Testing
 
 1. **Install the script:**
-   - Open your userscript manager and install `adsbypasser.full.es7.user.js`.
+   - Open your userscript manager and install `adsbypasser.full.user.js` (or `adsbypasser.lite.user.js`).
 
 2. **Test on supported sites:**
    - Visit a site known to be supported by AdsBypasser.
