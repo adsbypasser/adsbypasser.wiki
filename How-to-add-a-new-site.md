@@ -7,6 +7,10 @@ If you want to add `example.com`, which is a short-link site, you should create 
 Example:
 
 ```javascript
+/**
+ * @domain example.com
+ */
+
 _.register({
   rule: {
     host: /example\.com$/,
@@ -28,15 +32,17 @@ You should register handler by `_.register`, which takes an object as an argumen
 
 Once you find out the URL you want, you could use `$.openLink` to redirect to the URL.
 
+Remember to add or update the domain name you added in the JSDoc. This helps us add `// @match *://example.com/*` to the userscript metadata.
+
 ### Avoid name conflict
 
 You can register two or more handlers in one file.
-But if you need to define new variable outside the handlers, wrap them into a function scope.
+But if you need to define new variable outside the handlers, wrap them into a function scope (a.k.a. IIFE, Immediately Invoked Function Expression).
 
 For example:
 
 ```javascript
-(function () {
+(() => {
   'use strict';
 
   async function commonRunner () {
