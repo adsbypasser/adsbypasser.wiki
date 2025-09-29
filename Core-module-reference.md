@@ -170,11 +170,11 @@ _.tryEvery(500, function () {
 
 ## `_.info([...])` {void}
 
-`_.info` is a wrapper of `console.info` and adds `'NoPicAds: '` in front of the message.
+`_.info` is a wrapper of `console.info` and adds `'AdsBypasser: '` in front of the message.
 
 ## `_.warn([...])` {void}
 
-`_.warn` is a wrapper of `console.warn` and adds `'NoPicAds: '` in front of the message.
+`_.warn` is a wrapper of `console.warn` and adds `'AdsBypasser: '` in front of the message.
 
 ## `_.register(handler)` {void}
 
