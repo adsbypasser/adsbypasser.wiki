@@ -13,7 +13,7 @@ Example:
 
 _.register({
   rule: {
-    host: /example\.com$/,
+    host: /^example\.com$/,
   },
   async ready () {
     let a = $('#skip');
