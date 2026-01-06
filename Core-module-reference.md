@@ -279,7 +279,7 @@ The matched result will pass to handlers.
 
 ### String
 
-A match string described in [Match Patterns - Google Chrome][1].
+A match string described in [Match Patterns - Chrome for Developers][1].
 
 The URL will pass to handlers.
 
