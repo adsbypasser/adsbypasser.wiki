@@ -254,7 +254,7 @@ The URL pattern used in `_.register` can be the following types.
 ### Array
 
 Contains serial of rules, and will stop at the first matched rule.
-Rules can be `Function`, `Object`, `RegExp`, `String`, or `Array`.
+Rules can be `Object`, `RegExp`, `String`, or `Array`.
 
 ### Object
 
